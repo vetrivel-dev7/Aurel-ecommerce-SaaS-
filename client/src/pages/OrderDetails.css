@@ -1,0 +1,653 @@
+.aurel-order-details-page {
+    min-height: 100vh;
+    background: #f7f5f0;
+    color: #292820;
+    font-family: "Inter", sans-serif;
+}
+
+.aurel-detail-header {
+    min-height: 88px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fbfaf7;
+    border-bottom: 1px solid #e7e2d9;
+}
+
+.aurel-detail-logo {
+    display: flex;
+    flex-direction: column;
+    color: #292820;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: .17em;
+}
+
+.aurel-detail-logo span {
+    margin-top: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: .2em;
+}
+
+.aurel-detail-back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border: 1px solid #292820;
+    color: #49463e;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .13em;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.aurel-detail-back:hover {
+    background: #292820;
+    color: #fff;
+}
+
+.aurel-detail-main {
+    width: min(1120px, 88%);
+    margin: auto;
+    padding: 48px 0 100px;
+}
+
+.aurel-detail-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #a0988c;
+    font-size: 10px;
+    letter-spacing: .12em;
+}
+
+.aurel-detail-breadcrumb a {
+    color: #716b60;
+    text-decoration: none;
+}
+
+.aurel-detail-hero {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 55px 0 40px;
+}
+
+.aurel-detail-eyebrow {
+    color: #9a8060;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .2em;
+}
+
+.aurel-detail-hero h1 {
+    margin: 15px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(44px, 5.5vw, 66px);
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -.04em;
+}
+
+.aurel-detail-hero h1 span {
+    color: #aa8963;
+}
+
+.aurel-detail-hero>div:first-child>p:last-child {
+    color: #77736b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.aurel-detail-order-number {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.aurel-detail-order-number span,
+.aurel-detail-status-info>span {
+    color: #999084;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .15em;
+}
+
+.aurel-detail-order-number strong {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: 400;
+}
+
+.aurel-detail-status-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 25px 30px;
+    background: #fffefa;
+    border: 1px solid #e9e4db;
+}
+
+.aurel-detail-status-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.aurel-detail-status-info>strong {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.aurel-detail-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    background: #f1eee7;
+    color: #74644c;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.aurel-detail-status i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.aurel-detail-status.delivered {
+    background: #e9f1e8;
+    color: #557653;
+}
+
+.aurel-detail-status.shipped {
+    background: #eaf0f5;
+    color: #55738b;
+}
+
+.aurel-detail-status.confirmed {
+    background: #f0edf7;
+    color: #766391;
+}
+
+.aurel-detail-status.cancelled {
+    background: #f7eae7;
+    color: #a35f53;
+}
+
+.aurel-detail-content-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 25px;
+    align-items: start;
+    margin-top: 28px;
+}
+
+.aurel-detail-left {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.aurel-detail-panel {
+    padding: 30px;
+    background: #fffefa;
+    border: 1px solid #e9e4db;
+}
+
+.aurel-detail-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 23px;
+    border-bottom: 1px solid #eeeae2;
+}
+
+.aurel-detail-panel-heading>div:first-child>span {
+    color: #9a8060;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .17em;
+}
+
+.aurel-detail-panel-heading h2,
+.aurel-detail-summary h2 {
+    margin-top: 9px;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.aurel-detail-item-count {
+    color: #91897e;
+    font-size: 10px;
+    letter-spacing: .12em;
+}
+
+.aurel-detail-products {
+    padding-top: 8px;
+}
+
+.aurel-detail-product {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid #f0ede7;
+}
+
+.aurel-detail-product:last-child {
+    border-bottom: none;
+}
+
+.aurel-detail-product-visual {
+    width: 65px;
+    height: 75px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2efe8;
+    color: #98876e;
+}
+
+.aurel-detail-product-visual svg {
+    width: 34px;
+    height: 34px;
+}
+
+.aurel-detail-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.aurel-detail-product-info h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.aurel-detail-product-info p {
+    margin-top: 6px;
+    color: #817b71;
+    font-size: 12px;
+}
+
+.aurel-detail-product-info>span {
+    display: block;
+    margin-top: 6px;
+    color: #9a8060;
+    font-size: 11px;
+}
+
+.aurel-detail-product-total {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.aurel-detail-no-items {
+    padding-top: 25px;
+    color: #817b71;
+    font-size: 14px;
+}
+
+.aurel-detail-address-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2efe8;
+    color: #9a8060;
+}
+
+.aurel-detail-address-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.aurel-detail-address {
+    padding-top: 23px;
+}
+
+.aurel-detail-address h3 {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.aurel-detail-address p {
+    margin-top: 9px;
+    color: #77736b;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.aurel-detail-address .aurel-detail-address-text {
+    max-width: 450px;
+    color: #5f5b52;
+}
+
+.aurel-detail-summary {
+    padding: 30px 25px;
+    background: #eeebe3;
+    border: 1px solid #e3ded4;
+}
+
+.aurel-detail-summary h2 {
+    margin-bottom: 27px;
+}
+
+.aurel-detail-summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ded8cd;
+    font-size: 12px;
+}
+
+.aurel-detail-summary-row span {
+    color: #77736b;
+}
+
+.aurel-detail-summary-row strong {
+    color: #39372f;
+    font-weight: 600;
+    text-align: right;
+}
+
+.aurel-detail-summary-total {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 23px 0;
+}
+
+.aurel-detail-summary-total span {
+    color: #8d806d;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .15em;
+}
+
+.aurel-detail-summary-total strong {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.aurel-detail-summary-note {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 16px;
+    background: rgba(255, 255, 255, .45);
+}
+
+.aurel-detail-summary-note span {
+    color: #a18460;
+    font-size: 18px;
+}
+
+.aurel-detail-summary-note p {
+    color: #77736b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.aurel-detail-orders-button {
+    display: block;
+    margin-top: 22px;
+    padding: 16px 12px;
+    background: #292820;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .13em;
+    transition: background .3s ease;
+}
+
+.aurel-detail-orders-button:hover {
+    background: #9a8060;
+}
+
+.aurel-detail-footer {
+    padding: 30px 15px;
+    border-top: 1px solid #e7e2d9;
+    text-align: center;
+}
+
+.aurel-detail-footer span {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: .2em;
+}
+
+.aurel-detail-footer p {
+    margin-top: 7px;
+    color: #928a7e;
+    font-size: 9px;
+    letter-spacing: .2em;
+}
+
+.aurel-detail-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f7f5f0;
+}
+
+.aurel-detail-loading>div,
+.aurel-detail-error-logo {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: .2em;
+    color: #292820;
+    text-decoration: none;
+}
+
+.aurel-detail-loading>span {
+    width: 130px;
+    height: 2px;
+    margin: 24px 0 15px;
+    background: #e1dbd0;
+    position: relative;
+    overflow: hidden;
+}
+
+.aurel-detail-loading>span::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #9a8060;
+    animation: aurelDetailLoading 1.2s ease-in-out infinite;
+}
+
+.aurel-detail-loading p {
+    color: #898176;
+    font-size: 12px;
+    letter-spacing: .1em;
+}
+
+@keyframes aurelDetailLoading {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
+
+.aurel-detail-error-page {
+    min-height: 100vh;
+    padding: 35px 7%;
+    background: #f7f5f0;
+}
+
+.aurel-detail-error-content {
+    max-width: 550px;
+    margin: 150px auto;
+    text-align: center;
+}
+
+.aurel-detail-error-content>span {
+    color: #9a8060;
+    font-size: 10px;
+    letter-spacing: .2em;
+}
+
+.aurel-detail-error-content h1 {
+    margin: 20px 0;
+    font-family: Georgia, serif;
+    font-size: 43px;
+    font-weight: 400;
+}
+
+.aurel-detail-error-content p {
+    color: #77736b;
+    font-size: 14px;
+}
+
+.aurel-detail-error-content a {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 22px;
+    background: #292820;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: .13em;
+}
+
+@media (max-width: 850px) {
+    .aurel-detail-content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aurel-detail-summary {
+        order: -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .aurel-detail-header {
+        min-height: 72px;
+        padding: 13px 5%;
+    }
+
+    .aurel-detail-logo {
+        font-size: 24px;
+    }
+
+    .aurel-detail-logo span {
+        font-size: 7px;
+    }
+
+    .aurel-detail-back {
+        font-size: 9px;
+    }
+
+    .aurel-detail-main {
+        width: 90%;
+        padding: 30px 0 65px;
+    }
+
+    .aurel-detail-hero {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 40px 0 28px;
+    }
+
+    .aurel-detail-hero h1 {
+        font-size: 46px;
+    }
+
+    .aurel-detail-hero>div:first-child>p:last-child {
+        font-size: 13px;
+    }
+
+    .aurel-detail-order-number {
+        align-items: flex-start;
+    }
+
+    .aurel-detail-status-card {
+        grid-template-columns: 1fr 1fr;
+        padding: 21px 17px;
+        gap: 24px 12px;
+    }
+
+    .aurel-detail-status-card> :first-child {
+        grid-column: 1 / -1;
+    }
+
+    .aurel-detail-panel {
+        padding: 22px 17px;
+    }
+
+    .aurel-detail-panel-heading h2,
+    .aurel-detail-summary h2 {
+        font-size: 23px;
+    }
+
+    .aurel-detail-product {
+        gap: 11px;
+    }
+
+    .aurel-detail-product-visual {
+        width: 52px;
+        height: 62px;
+    }
+
+    .aurel-detail-product-info h3 {
+        font-size: 15px;
+    }
+
+    .aurel-detail-product-info p {
+        font-size: 11px;
+    }
+
+    .aurel-detail-product-total {
+        font-size: 12px;
+    }
+
+    .aurel-detail-summary {
+        padding: 25px 19px;
+    }
+}
+
+
+.aurel-detail-back {
+    display: inline-flex !important;
+    padding: 13px 20px !important;
+    border: 1px solid #292820 !important;
+    border-radius: 0 !important;
+    color: #49463e !important;
+    text-decoration: none !important;
+}
+
+.aurel-detail-back:hover {
+    background: #292820 !important;
+    color: #ffffff !important;
+}

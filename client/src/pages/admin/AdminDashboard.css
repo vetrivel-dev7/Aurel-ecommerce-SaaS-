@@ -1,0 +1,763 @@
+.aurel-admin {
+    --admin-bg: #f5f4f0;
+    --admin-card: #ffffff;
+    --admin-dark: #292923;
+    --admin-muted: #89877f;
+    --admin-border: #e9e7e0;
+    --admin-accent: #9b8060;
+
+    min-height: 100vh;
+    display: flex;
+    background: var(--admin-bg);
+    color: var(--admin-dark);
+    font-family: var(--aurel-sans, Arial, sans-serif);
+}
+
+/* SIDEBAR */
+
+.aurel-admin-sidebar {
+    width: 255px;
+    min-height: 100vh;
+    padding: 36px 23px 25px;
+    background: #292923;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.aurel-admin-brand {
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 34px;
+    letter-spacing: 2px;
+    line-height: 1;
+}
+
+.aurel-admin-brand span {
+    color: #c4a783;
+}
+
+.aurel-admin-brand small {
+    display: block;
+    margin-top: 12px;
+    color: #aaa69d;
+    font-family: var(--aurel-sans, Arial, sans-serif);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.aurel-admin-nav-label {
+    margin: 65px 0 17px 12px;
+    color: #8e8b82;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.aurel-admin-nav {
+    display: grid;
+    gap: 8px;
+}
+
+.aurel-admin-nav a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 13px;
+    border-radius: 5px;
+    color: #c7c4bc;
+    text-decoration: none;
+    font-size: 12px;
+    transition: .25s ease;
+}
+
+.aurel-admin-nav a:hover,
+.aurel-admin-nav a.active {
+    background: #414139;
+    color: #fff;
+}
+
+.aurel-admin-nav a.active {
+    box-shadow: inset 2px 0 #c4a783;
+}
+
+.aurel-admin-nav-icon {
+    width: 20px;
+    color: #c4a783;
+    font-size: 18px;
+    text-align: center;
+}
+
+.aurel-admin-sidebar-bottom {
+    margin-top: auto;
+    padding: 20px 5px 0;
+    border-top: 1px solid #45453d;
+    color: #aaa69d;
+    font-size: 10px;
+}
+
+.aurel-admin-live-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #91a987;
+}
+
+.aurel-admin-sidebar-bottom a {
+    display: block;
+    margin-top: 18px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+/* MAIN */
+
+.aurel-admin-main {
+    width: calc(100% - 255px);
+    min-width: 0;
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 42px 4.5%;
+}
+
+.aurel-admin-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.aurel-admin-breadcrumb {
+    margin-bottom: 12px;
+    color: var(--admin-accent);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.aurel-admin-topbar h1 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.aurel-admin-subtitle {
+    margin-top: 10px;
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.aurel-admin-refresh {
+    padding: 12px 17px;
+    border: 1px solid #d9d6cd;
+    background: transparent;
+    color: var(--admin-dark);
+    font-size: 11px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.aurel-admin-refresh:hover {
+    background: var(--admin-dark);
+    color: white;
+}
+
+.aurel-admin-refresh:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+/* KPI CARDS */
+
+.aurel-admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.aurel-admin-stat-card {
+    min-width: 0;
+    padding: 24px 21px;
+    border: 1px solid var(--admin-border);
+    background: var(--admin-card);
+}
+
+.aurel-admin-stat-card.revenue-card {
+    background: #34342d;
+    color: #fff;
+    border-color: #34342d;
+}
+
+.aurel-admin-stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: var(--admin-muted);
+    font-size: 9px;
+    letter-spacing: 1.4px;
+}
+
+.revenue-card .aurel-admin-stat-top {
+    color: #c3bdb1;
+}
+
+.aurel-admin-stat-icon {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #e8e5dd;
+    border-radius: 50%;
+    color: var(--admin-accent);
+    font-size: 15px;
+}
+
+.revenue-card .aurel-admin-stat-icon {
+    border-color: #5d5b50;
+    color: #d6b994;
+}
+
+.aurel-admin-stat-card h2 {
+    margin-top: 23px;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(27px, 2.7vw, 37px);
+    font-weight: 400;
+    overflow-wrap: anywhere;
+}
+
+.aurel-admin-stat-card>p {
+    margin-top: 9px;
+    color: var(--admin-muted);
+    font-size: 10px;
+}
+
+.revenue-card>p {
+    color: #bcb7ad;
+}
+
+/* PANELS */
+
+.aurel-admin-analytics {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(240px, .9fr);
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.aurel-admin-panel {
+    min-width: 0;
+    padding: 26px;
+    border: 1px solid var(--admin-border);
+    background: var(--admin-card);
+}
+
+.aurel-admin-panel-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.aurel-admin-panel-heading>div>p {
+    margin-bottom: 9px;
+    color: var(--admin-accent);
+    font-size: 9px;
+    letter-spacing: 1.7px;
+}
+
+.aurel-admin-panel-heading h2 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.aurel-admin-panel-heading>span,
+.aurel-admin-panel-heading>a {
+    color: var(--admin-muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* REVENUE CHART */
+
+.aurel-admin-chart {
+    height: 230px;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 17px;
+    margin-top: 30px;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.aurel-admin-chart-column {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.aurel-admin-chart-value {
+    min-height: 25px;
+    color: var(--admin-muted);
+    font-size: 8px;
+    white-space: nowrap;
+}
+
+.aurel-admin-chart-bar-area {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.aurel-admin-chart-bar {
+    width: min(42px, 75%);
+    min-height: 3px;
+    background: #b9a187;
+    transition: height .5s ease;
+}
+
+.aurel-admin-chart-column>span {
+    padding: 12px 0;
+    color: var(--admin-muted);
+    font-size: 10px;
+}
+
+.aurel-admin-chart-note {
+    margin-top: 15px;
+    color: #99968e;
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+/* STATUS PANEL */
+
+.aurel-admin-status-total {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 30px 0 22px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.aurel-admin-status-total strong {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 42px;
+    font-weight: 400;
+}
+
+.aurel-admin-status-total span {
+    color: var(--admin-muted);
+    font-size: 10px;
+}
+
+.aurel-admin-status-list {
+    display: grid;
+    gap: 19px;
+}
+
+.aurel-admin-status-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #77756e;
+    font-size: 11px;
+}
+
+.aurel-admin-status-row strong {
+    margin-left: auto;
+    color: var(--admin-dark);
+    font-size: 12px;
+}
+
+.aurel-admin-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.aurel-admin-status-dot.pending {
+    background: #c59b61;
+}
+
+.aurel-admin-status-dot.delivered {
+    background: #81977a;
+}
+
+.aurel-admin-status-dot.cancelled {
+    background: #b77972;
+}
+
+.aurel-admin-panel-link {
+    display: inline-block;
+    margin-top: 28px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #b9a187;
+    color: var(--admin-dark);
+    font-size: 10px;
+    text-decoration: none;
+}
+
+/* RECENT ORDERS */
+
+.aurel-admin-recent-panel {
+    margin-bottom: 20px;
+}
+
+.aurel-admin-table-wrap {
+    width: 100%;
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+.aurel-admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.aurel-admin-table th {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--admin-border);
+    color: #99958b;
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 1.2px;
+}
+
+.aurel-admin-table td {
+    padding: 17px 12px;
+    border-bottom: 1px solid #f0eee9;
+    color: #66645e;
+    font-size: 11px;
+}
+
+.aurel-admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.aurel-admin-order-id,
+.aurel-admin-order-amount {
+    color: var(--admin-dark) !important;
+    font-weight: 600;
+}
+
+.aurel-admin-badge {
+    display: inline-block;
+    padding: 7px 10px;
+    border-radius: 2px;
+    background: #f0eee9;
+    color: #77736a;
+    font-size: 9px;
+    text-transform: capitalize;
+}
+
+.aurel-admin-badge.pending {
+    background: #f5eee2;
+    color: #9b7542;
+}
+
+.aurel-admin-badge.confirmed,
+.aurel-admin-badge.shipped {
+    background: #eaf0f3;
+    color: #607f91;
+}
+
+.aurel-admin-badge.delivered {
+    background: #eaf0e8;
+    color: #65805d;
+}
+
+.aurel-admin-badge.cancelled {
+    background: #f5eae8;
+    color: #a36b65;
+}
+
+/* EMPTY / LOADING / ERROR */
+
+.aurel-admin-empty {
+    padding: 55px 15px;
+    text-align: center;
+}
+
+.aurel-admin-empty>span {
+    color: #b9a187;
+    font-size: 35px;
+}
+
+.aurel-admin-empty h3 {
+    margin-top: 10px;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.aurel-admin-empty p {
+    margin-top: 8px;
+    color: var(--admin-muted);
+    font-size: 11px;
+}
+
+.aurel-admin-loading {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.aurel-admin-spinner {
+    width: 19px;
+    height: 19px;
+    border: 2px solid #dedbd2;
+    border-top-color: #9b8060;
+    border-radius: 50%;
+    animation: aurelAdminSpin .8s linear infinite;
+}
+
+@keyframes aurelAdminSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.aurel-admin-error {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px;
+    margin-bottom: 20px;
+    background: #f5eae8;
+    color: #a36b65;
+    font-size: 12px;
+}
+
+.aurel-admin-error button {
+    border: none;
+    background: transparent;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* BOTTOM CARDS */
+
+.aurel-admin-bottom-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.aurel-admin-summary-card,
+.aurel-admin-action-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid var(--admin-border);
+    background: #fff;
+}
+
+.aurel-admin-summary-card>p,
+.aurel-admin-action-card>span {
+    color: var(--admin-accent);
+    font-size: 9px;
+    letter-spacing: 1.4px;
+}
+
+.aurel-admin-summary-card h2 {
+    margin: 18px 0 8px;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.aurel-admin-summary-card>span {
+    color: var(--admin-muted);
+    font-size: 9px;
+}
+
+.aurel-admin-action-card {
+    color: var(--admin-dark);
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.aurel-admin-action-card:hover {
+    border-color: #b9a187;
+    transform: translateY(-3px);
+}
+
+.aurel-admin-action-card h2 {
+    margin: 15px 0 8px;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.aurel-admin-action-card p {
+    color: var(--admin-muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.aurel-admin-action-card strong {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+
+.aurel-admin-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 0 5px;
+    margin-top: 25px;
+    border-top: 1px solid var(--admin-border);
+    color: #99958b;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1150px) {
+    .aurel-admin-sidebar {
+        width: 215px;
+    }
+
+    .aurel-admin-main {
+        width: calc(100% - 215px);
+        padding: 35px 3%;
+    }
+
+    .aurel-admin-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aurel-admin-analytics {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .aurel-admin {
+        display: block;
+    }
+
+    .aurel-admin-sidebar {
+        width: 100%;
+        min-height: unset;
+        padding: 20px;
+    }
+
+    .aurel-admin-brand {
+        font-size: 27px;
+    }
+
+    .aurel-admin-nav-label,
+    .aurel-admin-sidebar-bottom {
+        display: none;
+    }
+
+    .aurel-admin-nav {
+        display: flex;
+        gap: 5px;
+        margin-top: 22px;
+        overflow-x: auto;
+    }
+
+    .aurel-admin-nav a {
+        flex-shrink: 0;
+        padding: 11px 12px;
+        font-size: 10px;
+    }
+
+    .aurel-admin-main {
+        width: 100%;
+        padding: 30px 18px;
+    }
+
+    .aurel-admin-topbar {
+        align-items: flex-start;
+    }
+
+    .aurel-admin-topbar h1 {
+        font-size: 36px;
+    }
+
+    .aurel-admin-refresh {
+        padding: 10px;
+        white-space: nowrap;
+    }
+
+    .aurel-admin-refresh span {
+        display: none;
+    }
+
+    .aurel-admin-stats {
+        gap: 10px;
+    }
+
+    .aurel-admin-stat-card {
+        padding: 18px 14px;
+    }
+
+    .aurel-admin-stat-card h2 {
+        font-size: 27px;
+    }
+
+    .aurel-admin-stat-top {
+        font-size: 8px;
+    }
+
+    .aurel-admin-stat-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .aurel-admin-panel {
+        padding: 20px 15px;
+    }
+
+    .aurel-admin-chart {
+        gap: 7px;
+    }
+
+    .aurel-admin-chart-value {
+        font-size: 7px;
+    }
+
+    .aurel-admin-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aurel-admin-footer {
+        font-size: 7px;
+    }
+}
+
+@media (max-width: 380px) {
+    .aurel-admin-main {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .aurel-admin-stats {
+        grid-template-columns: 1fr;
+    }
+}

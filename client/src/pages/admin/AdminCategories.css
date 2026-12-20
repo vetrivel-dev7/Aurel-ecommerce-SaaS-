@@ -1,0 +1,695 @@
+/* =========================================
+   AUREL — CATEGORY MANAGEMENT
+========================================= */
+
+.aurel-categories-page {
+    min-height: 100vh;
+    background: #f7f6f2;
+    padding: 42px 48px;
+    color: #25251f;
+    font-family: Arial, sans-serif;
+}
+
+.aurel-categories-container {
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+/* BREADCRUMB */
+
+.aurel-categories-breadcrumb {
+    display: flex;
+    gap: 12px;
+    color: #99968d;
+    font-size: 14px;
+    margin-bottom: 36px;
+}
+
+.aurel-categories-breadcrumb a {
+    color: #77746c;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.aurel-categories-breadcrumb a:hover {
+    color: #25251f;
+}
+
+/* HEADER */
+
+.aurel-categories-header,
+.aurel-category-section-heading,
+.aurel-category-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.aurel-categories-eyebrow {
+    color: #999184;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    margin: 0 0 12px;
+}
+
+.aurel-categories-header h1 {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: 400;
+    letter-spacing: -1.2px;
+    margin: 0;
+}
+
+.aurel-categories-subtitle {
+    color: #88847c;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.aurel-categories-add-button {
+    background: #292923;
+    color: white;
+    border: 0;
+    padding: 16px 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background .25s ease;
+}
+
+.aurel-categories-add-button:hover,
+.aurel-category-submit:hover {
+    background: #555247;
+}
+
+.aurel-categories-add-button span {
+    font-size: 21px;
+    margin-right: 9px;
+}
+
+/* MESSAGE */
+
+.aurel-categories-message {
+    background: #eeece5;
+    border-left: 3px solid #77715f;
+    padding: 17px 20px;
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.aurel-categories-message button {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font-size: 23px;
+    color: #555247;
+}
+
+/* STATS */
+
+.aurel-categories-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 38px 0;
+}
+
+.aurel-categories-stat {
+    background: #fff;
+    border: 1px solid #eeece6;
+    padding: 28px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.aurel-categories-stat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(40, 38, 30, .05);
+}
+
+.aurel-categories-stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #77746c;
+    font-size: 15px;
+}
+
+.aurel-categories-stat-icon {
+    width: 40px;
+    height: 40px;
+    background: #f3f1eb;
+    display: grid;
+    place-items: center;
+    color: #625e51;
+    font-size: 19px;
+}
+
+.aurel-categories-stat h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin: 20px 0 8px;
+}
+
+.aurel-categories-stat p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #99958c;
+    margin: 0;
+}
+
+/* FORM + LIST SECTIONS */
+
+.aurel-category-form-section,
+.aurel-categories-list-section {
+    background: #fff;
+    border: 1px solid #eeece6;
+    padding: 36px;
+    margin-bottom: 30px;
+}
+
+.aurel-category-section-heading {
+    padding-bottom: 26px;
+    border-bottom: 1px solid #efeee9;
+    margin-bottom: 28px;
+}
+
+.aurel-category-section-heading h2,
+.aurel-category-list-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.aurel-category-cancel {
+    background: transparent;
+    border: 1px solid #dedbd2;
+    padding: 12px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #454239;
+    transition: .2s ease;
+}
+
+.aurel-category-cancel:hover {
+    background: #f1efe9;
+}
+
+/* FORM */
+
+.aurel-category-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.aurel-category-field {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.aurel-category-field label {
+    font-size: 15px;
+    color: #56534b;
+    font-weight: 600;
+}
+
+.aurel-category-field input,
+.aurel-category-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background: #fcfbf8;
+    border: 1px solid #e7e4dc;
+    padding: 16px;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    outline: none;
+    transition: border .2s ease, background .2s ease;
+}
+
+.aurel-category-field input:focus,
+.aurel-category-field textarea:focus {
+    border-color: #8b8576;
+    background: #fff;
+}
+
+.aurel-category-field input::placeholder,
+.aurel-category-field textarea::placeholder {
+    color: #aaa69d;
+}
+
+.aurel-category-field textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.aurel-category-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.aurel-category-submit,
+.aurel-category-secondary {
+    border: 0;
+    padding: 15px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.aurel-category-submit {
+    background: #292923;
+    color: white;
+}
+
+.aurel-category-secondary {
+    background: #f1efe9;
+    color: #454239;
+}
+
+.aurel-category-secondary:hover {
+    background: #e6e3da;
+}
+
+/* CATEGORY LIST */
+
+.aurel-category-list-heading {
+    margin-bottom: 26px;
+}
+
+.aurel-category-list-heading h2 span {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #aaa69d;
+    margin-left: 5px;
+}
+
+/* SEARCH */
+
+.aurel-categories-toolbar {
+    margin-bottom: 24px;
+}
+
+.aurel-categories-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 380px;
+    max-width: 100%;
+    background: #fcfbf8;
+    border: 1px solid #e7e4dc;
+    padding: 0 16px;
+    box-sizing: border-box;
+    transition: border .2s ease;
+}
+
+.aurel-categories-search:focus-within {
+    border-color: #8b8576;
+}
+
+.aurel-categories-search span {
+    color: #898477;
+    font-size: 24px;
+}
+
+.aurel-categories-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    padding: 15px 0;
+    font-family: inherit;
+    font-size: 15px;
+    color: #333;
+}
+
+/* TABLE */
+
+.aurel-categories-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.aurel-categories-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.aurel-categories-table th {
+    background: #f6f5f1;
+    color: #898477;
+    font-size: 12px;
+    letter-spacing: 1.1px;
+    font-weight: 700;
+    padding: 19px 17px;
+    white-space: nowrap;
+}
+
+.aurel-categories-table td {
+    padding: 19px 17px;
+    border-bottom: 1px solid #efeee9;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #66635b;
+    vertical-align: middle;
+}
+
+.aurel-category-id {
+    color: #999184 !important;
+    font-size: 14px !important;
+}
+
+.aurel-category-name {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 180px;
+}
+
+.aurel-category-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #f0eee7;
+    color: #625e51;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+.aurel-category-name strong {
+    color: #39372f;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.aurel-category-description {
+    max-width: 350px;
+    color: #99958c !important;
+}
+
+.aurel-category-actions {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+.aurel-category-actions button {
+    padding: 10px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #e5e2da;
+    background: #fff;
+    transition: .2s ease;
+}
+
+.aurel-category-edit:hover {
+    background: #292923;
+    color: white;
+    border-color: #292923;
+}
+
+.aurel-category-delete {
+    color: #a45f53;
+}
+
+.aurel-category-delete:hover {
+    background: #a45f53;
+    color: white;
+    border-color: #a45f53;
+}
+
+/* EMPTY STATE */
+
+.aurel-categories-empty {
+    text-align: center;
+    padding: 50px !important;
+    color: #999 !important;
+    font-size: 15px !important;
+}
+
+/* FOOTER */
+
+.aurel-categories-footer {
+    padding: 25px 0;
+    text-align: center;
+    color: #aaa69d;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.aurel-categories-footer span {
+    margin: 0 8px;
+}
+
+/* LOADING */
+
+.aurel-categories-loading {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    color: #777;
+    background: #f7f6f2;
+    font-size: 16px;
+}
+
+.aurel-categories-spinner {
+    width: 32px;
+    height: 32px;
+    border: 2px solid #dedbd2;
+    border-top-color: #34332d;
+    border-radius: 50%;
+    animation: aurel-categories-spin .8s linear infinite;
+}
+
+@keyframes aurel-categories-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .aurel-categories-page {
+        padding: 35px 28px;
+    }
+
+    .aurel-categories-header h1 {
+        font-size: 42px;
+    }
+
+    .aurel-category-form-section,
+    .aurel-categories-list-section {
+        padding: 28px;
+    }
+
+    .aurel-category-section-heading h2,
+    .aurel-category-list-heading h2 {
+        font-size: 27px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .aurel-categories-page {
+        padding: 25px 16px;
+    }
+
+    .aurel-categories-breadcrumb {
+        font-size: 13px;
+        margin-bottom: 27px;
+    }
+
+    .aurel-categories-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .aurel-categories-header h1 {
+        font-size: 38px;
+    }
+
+    .aurel-categories-subtitle {
+        font-size: 15px;
+    }
+
+    .aurel-categories-add-button {
+        width: 100%;
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .aurel-categories-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin: 28px 0;
+    }
+
+    .aurel-categories-stat {
+        padding: 18px 14px;
+    }
+
+    .aurel-categories-stat-top {
+        font-size: 13px;
+    }
+
+    .aurel-categories-stat-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 16px;
+    }
+
+    .aurel-categories-stat h2 {
+        font-size: 34px;
+    }
+
+    .aurel-categories-stat p {
+        font-size: 13px;
+    }
+
+    .aurel-category-form-section,
+    .aurel-categories-list-section {
+        padding: 23px 17px;
+        margin-bottom: 22px;
+    }
+
+    .aurel-category-section-heading,
+    .aurel-category-list-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .aurel-category-section-heading h2,
+    .aurel-category-list-heading h2 {
+        font-size: 25px;
+    }
+
+    .aurel-category-cancel {
+        width: 100%;
+    }
+
+    .aurel-category-form-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .aurel-category-field label {
+        font-size: 14px;
+    }
+
+    .aurel-category-field input,
+    .aurel-category-field textarea {
+        font-size: 15px;
+        padding: 14px;
+    }
+
+    .aurel-category-form-actions {
+        flex-direction: column;
+    }
+
+    .aurel-category-submit,
+    .aurel-category-secondary {
+        width: 100%;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .aurel-categories-search {
+        width: 100%;
+    }
+
+    .aurel-categories-search input {
+        font-size: 14px;
+    }
+
+    .aurel-categories-table th {
+        font-size: 11px;
+        padding: 16px 13px;
+    }
+
+    .aurel-categories-table td {
+        font-size: 14px;
+        padding: 16px 13px;
+    }
+
+    .aurel-category-name strong {
+        font-size: 14px;
+    }
+
+    .aurel-category-actions button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .aurel-categories-footer {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .aurel-categories-page {
+        padding: 22px 12px;
+    }
+
+    .aurel-categories-header h1 {
+        font-size: 34px;
+    }
+
+    .aurel-categories-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .aurel-category-form-section,
+    .aurel-categories-list-section {
+        padding: 20px 13px;
+    }
+
+    .aurel-category-section-heading h2,
+    .aurel-category-list-heading h2 {
+        font-size: 23px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aurel-categories-spinner {
+        animation: none;
+    }
+
+    .aurel-categories-stat,
+    .aurel-categories-add-button,
+    .aurel-category-submit,
+    .aurel-category-secondary {
+        transition: none;
+    }
+}

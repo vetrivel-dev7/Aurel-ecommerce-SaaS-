@@ -1,0 +1,221 @@
+/* PROFESSIONAL STORE ERROR PAGE */
+
+.store-error-page {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+    overflow-y: auto;
+    background: #f7f6f3;
+    box-sizing: border-box;
+}
+
+.store-error-card {
+    width: 100%;
+    max-width: 560px;
+    margin: auto;
+    padding: 55px 35px 40px;
+    background: #fff;
+    border: 1px solid #eae7e1;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.store-error-illustration {
+    width: 190px;
+    margin: 0 auto 28px;
+}
+
+.store-error-illustration svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.store-error-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a17b65;
+    font-weight: 600;
+}
+
+.store-error-card h1 {
+    margin: 16px 0 12px;
+    color: #252525;
+    font-size: clamp(25px, 4vw, 34px);
+    font-weight: 400;
+    letter-spacing: -0.8px;
+}
+
+.store-error-card p {
+    max-width: 390px;
+    margin: 0 auto;
+    color: #85817b;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.store-error-divider {
+    display: block;
+    width: 45px;
+    height: 1px;
+    margin: 28px auto;
+    background: #c5ad99;
+}
+
+.store-error-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 25px;
+    background: #252525;
+    border: 1px solid #252525;
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.store-error-button:hover {
+    background: #fff;
+    color: #252525;
+}
+
+.store-error-code {
+    display: block;
+    margin-top: 38px;
+    color: #b7b1a8;
+    font-size: 15px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 480px) {
+    .store-error-card {
+        padding: 40px 22px 30px;
+    }
+
+    .store-error-illustration {
+        width: 155px;
+    }
+
+    .store-error-card p {
+        font-size: 13px;
+    }
+}
+
+
+/* MINIMAL TOP WELCOME POPUP */
+.aurel-welcome-overlay {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 10000 !important;
+    background: rgba(0, 0, 0, 0.35) !important;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.aurel-welcome-card {
+    position: relative !important;
+    width: 320px !important;
+    max-width: calc(100% - 40px) !important;
+    min-height: auto !important;
+    padding: 30px 24px !important;
+    margin: 0 !important;
+    background: #f5f2eb !important;
+    color: #24231f !important;
+    text-align: center !important;
+    opacity: 1 !important;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e2ded4;
+}
+
+.aurel-welcome-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #927b5c;
+    margin: 0 0 7px;
+}
+
+.aurel-welcome-card h2 {
+    font-size: 15px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.aurel-welcome-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+    color: #24231f;
+}
+
+.aurel-welcome-continue {
+    display: none;
+}
+
+@keyframes aurelWelcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* =========================================
+   AUREL — THREE.JS HERO SCENE
+========================================= */
+
+.aurel-3d-scene {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.aurel-3d-scene canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    background: transparent !important;
+}
+
+/* Mobile performance */
+@media (max-width: 600px) {
+    .aurel-3d-scene {
+        display: none;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .aurel-3d-scene {
+        display: none;
+    }
+}

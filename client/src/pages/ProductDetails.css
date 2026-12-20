@@ -1,0 +1,840 @@
+/* =========================================
+   AUREL — PRODUCT DETAILS
+========================================= */
+
+.aurel-product-page {
+    background: #f8f7f4;
+    color: #292929;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* LOADING */
+
+.aurel-product-loading {
+    min-height: 100vh;
+    background: #f8f7f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    font-size: 16px;
+    color: #777;
+}
+
+.aurel-product-loading a {
+    color: #292929;
+    font-size: 15px;
+    text-decoration: none;
+    border-bottom: 1px solid #aaa69d;
+    padding-bottom: 5px;
+}
+
+/* BREADCRUMB */
+
+.aurel-product-breadcrumb {
+    padding: 30px 6%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: #888;
+    font-size: 14px;
+    letter-spacing: .4px;
+}
+
+.aurel-product-breadcrumb a {
+    color: #292929;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.aurel-product-breadcrumb a:hover {
+    color: #9a8063;
+}
+
+/* MAIN LAYOUT */
+
+.aurel-product-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(400px, .9fr);
+    gap: 7%;
+    padding: 10px 7% 110px;
+    align-items: start;
+}
+
+/* IMAGE GALLERY */
+
+.aurel-product-gallery {
+    min-width: 0;
+}
+
+.aurel-product-main-image {
+    position: relative;
+    width: 100%;
+    height: 720px;
+    overflow: hidden;
+    background: #eeece7;
+}
+
+.aurel-product-main-image>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 1s ease;
+}
+
+.aurel-product-main-image:hover>img {
+    transform: scale(1.035);
+}
+
+.aurel-product-image-label {
+    position: absolute;
+    bottom: 24px;
+    left: 25px;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 2.2px;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, .4);
+}
+
+.aurel-product-no-image {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 13px;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: #a99c8c;
+}
+
+.aurel-product-no-image span {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.aurel-product-thumbnails {
+    display: flex;
+    gap: 13px;
+    margin-top: 18px;
+}
+
+.aurel-product-thumbnails button {
+    width: 82px;
+    height: 100px;
+    padding: 0;
+    border: 1px solid #c6b7a5;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.aurel-product-thumbnails img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PRODUCT DETAILS */
+
+.aurel-product-details {
+    padding-top: 20px;
+    position: sticky;
+    top: 35px;
+    min-width: 0;
+}
+
+.aurel-product-eyebrow {
+    color: #9a8063;
+    text-transform: uppercase;
+    letter-spacing: 2.8px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.aurel-product-details h1 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(40px, 3.5vw, 54px);
+    font-weight: 400;
+    line-height: 1.16;
+    letter-spacing: -.7px;
+    margin: 0 0 24px;
+}
+
+.aurel-product-description {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 520px;
+    margin-bottom: 26px;
+}
+
+.aurel-product-price {
+    font-size: 29px;
+    font-weight: 500;
+    letter-spacing: .3px;
+    margin-bottom: 16px;
+}
+
+.aurel-product-stock {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 36px;
+}
+
+.aurel-stock-dot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    background: #72866c;
+    border-radius: 50%;
+}
+
+/* OPTIONS */
+
+.aurel-product-option {
+    border-top: 1px solid #dedbd5;
+    padding: 26px 0;
+}
+
+.aurel-option-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    letter-spacing: 1.8px;
+    font-weight: 600;
+}
+
+.aurel-option-heading strong {
+    font-size: 15px;
+    letter-spacing: .5px;
+    font-weight: 500;
+}
+
+.aurel-size-guide {
+    color: #888;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* COLORS */
+
+.aurel-color-options {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.aurel-color-options button {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #d4d0c9;
+    background: var(--swatch-color);
+    cursor: pointer;
+    outline: 1px solid transparent;
+    outline-offset: 5px;
+    transition: outline-color .2s ease, transform .2s ease;
+}
+
+.aurel-color-options button:hover {
+    transform: scale(1.08);
+}
+
+.aurel-color-options button.is-selected {
+    outline-color: #292929;
+}
+
+/* SIZES */
+
+.aurel-size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+.aurel-size-options button {
+    min-width: 55px;
+    height: 48px;
+    padding: 0 16px;
+    border: 1px solid #d7d3cc;
+    background: transparent;
+    color: #292929;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.aurel-size-options button:hover,
+.aurel-size-options button.is-selected {
+    background: #292929;
+    border-color: #292929;
+    color: white;
+}
+
+/* QUANTITY */
+
+.aurel-quantity-control {
+    display: flex;
+    align-items: center;
+    width: 155px;
+    height: 50px;
+    border: 1px solid #d7d3cc;
+}
+
+.aurel-quantity-control button {
+    flex: 1;
+    height: 100%;
+    border: none;
+    background: transparent;
+    font-size: 23px;
+    cursor: pointer;
+    color: #292929;
+    transition: background .2s ease;
+}
+
+.aurel-quantity-control button:hover:not(:disabled) {
+    background: #eeece7;
+}
+
+.aurel-quantity-control button:disabled {
+    opacity: .3;
+    cursor: not-allowed;
+}
+
+.aurel-quantity-control span {
+    min-width: 42px;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* ACTIONS */
+
+.aurel-product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+.aurel-add-cart,
+.aurel-add-wishlist {
+    width: 100%;
+    min-height: 59px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.aurel-add-cart {
+    background: #292929;
+    color: rgb(41, 39, 39);
+    border: 1px solid #292929;
+}
+
+.aurel-add-cart:hover:not(:disabled) {
+    background: #9b8264;
+    border-color: #9b8264;
+    color: whitesmoke;
+}
+
+.aurel-add-wishlist {
+    background: transparent;
+    border: 1px solid #bdb7ae;
+    color: #292929;
+}
+
+.aurel-add-wishlist:hover:not(:disabled) {
+    border-color: #d98aab;
+    background: #de8484;
+    color: whitesmoke;
+}
+
+.aurel-add-cart:disabled,
+.aurel-add-wishlist:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.aurel-product-message {
+    padding: 15px 18px;
+    margin-top: 17px;
+    background: #eeece7;
+    color: #53694c;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.aurel-size-reminder {
+    color: #9a8063;
+    font-size: 14px;
+    margin-top: 13px;
+    line-height: 1.6;
+}
+
+.aurel-product-small-info {
+    border-top: 1px solid #dedbd5;
+    margin-top: 28px;
+    padding-top: 23px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 1.2px;
+}
+
+/* PRODUCT INFORMATION */
+
+.aurel-product-information {
+    border-top: 1px solid #d8d4cd;
+    margin: 0 7%;
+    padding: 0 0 90px;
+}
+
+.aurel-product-info-tabs {
+    display: flex;
+    gap: 48px;
+    border-bottom: 1px solid #dedbd5;
+    overflow-x: auto;
+}
+
+.aurel-product-info-tabs button {
+    position: relative;
+    flex-shrink: 0;
+    background: transparent;
+    border: none;
+    padding: 28px 0;
+    color: #888;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.aurel-product-info-tabs button:hover {
+    color: #292929;
+}
+
+.aurel-product-info-tabs button.active {
+    color: #292929;
+}
+
+.aurel-product-info-tabs button.active::after {
+    content: "";
+    position: absolute;
+    height: 1px;
+    background: #292929;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+}
+
+.aurel-product-info-content {
+    min-height: 175px;
+    padding: 35px 0;
+}
+
+.aurel-delivery-content h3,
+.aurel-question-content h3 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 29px;
+    font-weight: 400;
+    margin: 0 0 18px;
+}
+
+.aurel-delivery-content p,
+.aurel-question-content p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 9px;
+}
+
+.aurel-question-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.aurel-question-content button {
+    flex-shrink: 0;
+    border: 1px solid #292929;
+    background: transparent;
+    padding: 17px 25px;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.aurel-question-content button:hover {
+    background: #292929;
+    color: white;
+}
+
+/* STORE INFORMATION */
+
+.aurel-product-store-info {
+    border-top: 1px solid #dedbd5;
+    padding: 40px 0;
+}
+
+.aurel-product-store-info h3,
+.aurel-safe-checkout h3 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 29px;
+    font-weight: 400;
+    margin: 0 0 28px;
+}
+
+.aurel-product-meta {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.aurel-product-meta div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.aurel-product-meta span {
+    font-size: 12px;
+    color: #999;
+    letter-spacing: 1.5px;
+}
+
+.aurel-product-meta strong {
+    font-size: 15px;
+    font-weight: 400;
+    color: #39372f;
+    overflow-wrap: anywhere;
+}
+
+/* SAFE CHECKOUT */
+
+.aurel-safe-checkout {
+    border-top: 1px solid #dedbd5;
+    padding: 40px 0 0;
+}
+
+.aurel-payment-methods {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.aurel-payment-methods span {
+    min-width: 75px;
+    padding: 14px 16px;
+    border: 1px solid #dedbd5;
+    background: #fff;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .3px;
+}
+
+.aurel-safe-checkout>p {
+    margin-top: 18px;
+    color: #888;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* BOTTOM EDITORIAL */
+
+.aurel-product-bottom {
+    background: #eae6df;
+    padding: 95px 20px;
+    text-align: center;
+}
+
+.aurel-product-bottom>p {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #927b60;
+    margin-bottom: 24px;
+}
+
+.aurel-product-bottom h2 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(42px, 5vw, 64px);
+    font-weight: 400;
+    margin: 0 0 18px;
+}
+
+.aurel-product-bottom h2 em {
+    color: #9b8264;
+    font-weight: 400;
+}
+
+.aurel-product-bottom>span {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+    .aurel-product-main {
+        grid-template-columns: minmax(0, 1fr) minmax(340px, .9fr);
+        gap: 35px;
+        padding: 10px 4% 85px;
+    }
+
+    .aurel-product-main-image {
+        height: 570px;
+    }
+
+    .aurel-product-details h1 {
+        font-size: 40px;
+    }
+
+    .aurel-product-description {
+        font-size: 15px;
+    }
+
+    .aurel-product-information {
+        margin: 0 4%;
+    }
+
+    .aurel-product-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 28px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .aurel-product-breadcrumb {
+        padding: 20px 5%;
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .aurel-product-main {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 35px;
+        padding: 5px 5% 65px;
+    }
+
+    .aurel-product-main-image {
+        height: min(125vw, 560px);
+        min-height: 380px;
+    }
+
+    .aurel-product-image-label {
+        bottom: 18px;
+        left: 17px;
+        font-size: 11px;
+    }
+
+    .aurel-product-no-image {
+        font-size: 42px;
+    }
+
+    .aurel-product-details {
+        position: static;
+        padding-top: 0;
+    }
+
+    .aurel-product-eyebrow {
+        font-size: 12px;
+        margin-bottom: 17px;
+    }
+
+    .aurel-product-details h1 {
+        font-size: clamp(35px, 8vw, 43px);
+        margin-bottom: 18px;
+    }
+
+    .aurel-product-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .aurel-product-price {
+        font-size: 27px;
+    }
+
+    .aurel-product-stock {
+        font-size: 13px;
+        margin-bottom: 28px;
+    }
+
+    .aurel-product-option {
+        padding: 23px 0;
+    }
+
+    .aurel-option-heading {
+        font-size: 12px;
+    }
+
+    .aurel-size-options button {
+        min-width: 50px;
+        height: 46px;
+        font-size: 13px;
+    }
+
+    .aurel-add-cart,
+    .aurel-add-wishlist {
+        min-height: 56px;
+        font-size: 12px;
+    }
+
+    .aurel-product-small-info {
+        font-size: 11px;
+    }
+
+    .aurel-product-information {
+        margin: 0 5%;
+        padding-bottom: 65px;
+    }
+
+    .aurel-product-info-tabs {
+        gap: 27px;
+    }
+
+    .aurel-product-info-tabs button {
+        padding: 22px 0;
+        font-size: 11px;
+    }
+
+    .aurel-product-info-content {
+        padding: 28px 0;
+    }
+
+    .aurel-delivery-content h3,
+    .aurel-question-content h3 {
+        font-size: 26px;
+    }
+
+    .aurel-delivery-content p,
+    .aurel-question-content p {
+        font-size: 14px;
+    }
+
+    .aurel-question-content {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .aurel-question-content button {
+        width: 100%;
+        padding: 16px;
+        font-size: 12px;
+    }
+
+    .aurel-product-store-info h3,
+    .aurel-safe-checkout h3 {
+        font-size: 26px;
+    }
+
+    .aurel-product-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 25px;
+        column-gap: 15px;
+    }
+
+    .aurel-product-meta span {
+        font-size: 11px;
+    }
+
+    .aurel-product-meta strong {
+        font-size: 14px;
+    }
+
+    .aurel-payment-methods {
+        gap: 8px;
+    }
+
+    .aurel-payment-methods span {
+        min-width: 62px;
+        padding: 11px 10px;
+        font-size: 12px;
+    }
+
+    .aurel-safe-checkout>p {
+        font-size: 13px;
+    }
+
+    .aurel-product-bottom {
+        padding: 75px 18px;
+    }
+
+    .aurel-product-bottom>p {
+        font-size: 11px;
+    }
+
+    .aurel-product-bottom h2 {
+        font-size: 43px;
+    }
+
+    .aurel-product-bottom>span {
+        font-size: 14px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .aurel-product-main {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .aurel-product-main-image {
+        min-height: 340px;
+    }
+
+    .aurel-product-details h1 {
+        font-size: 34px;
+    }
+
+    .aurel-product-meta {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .aurel-product-bottom h2 {
+        font-size: 37px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .aurel-product-main-image>img,
+    .aurel-color-options button,
+    .aurel-size-options button,
+    .aurel-product-info-tabs button,
+    .aurel-question-content button {
+        transition: none;
+    }
+}

@@ -1,0 +1,272 @@
+/* =================================
+   AUREL PREMIUM LOGIN PAGE
+================================= */
+
+.aurel-login-page {
+    min-height: 100vh;
+    display: flex;
+    background: #f7f6f2;
+    font-family: var(--aurel-sans, Arial, sans-serif);
+    overflow: hidden;
+}
+
+/* LEFT EDITORIAL IMAGE */
+
+.aurel-login-visual {
+    width: 52%;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.35)),
+        url("https://tse2.mm.bing.net/th/id/OIP.owxKEaefiVoQY3arqYfIggHaLG?r=0&w=1707&h=2560&rs=1&pid=ImgDetMain&o=7&rm=3") center / cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 65px;
+}
+
+.aurel-login-visual-content {
+    color: #fff;
+    max-width: 450px;
+    position: relative;
+    z-index: 1;
+}
+
+.aurel-login-visual-content span {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.aurel-login-visual-content h2 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 20px 0 12px;
+}
+
+.aurel-login-visual-content p {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+}
+
+/* RIGHT LOGIN SECTION */
+
+.aurel-login-content {
+    width: 48%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.aurel-login-home {
+    position: absolute;
+    top: 35px;
+    right: 45px;
+    color: #333;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    transition: color 0.25s ease;
+}
+
+.aurel-login-home:hover {
+    color: #8b765d;
+}
+
+.aurel-login-form {
+    width: 100%;
+    max-width: 390px;
+}
+
+.aurel-login-wordmark {
+    text-align: center;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 37px;
+    letter-spacing: 5px;
+    color: #252525;
+    margin-bottom: 55px;
+}
+
+.aurel-login-wordmark span {
+    color: #a58b68;
+}
+
+.aurel-login-heading {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 38px;
+    font-weight: 400;
+    color: #292929;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.aurel-login-subtitle {
+    color: #888;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.aurel-login-success {
+    background: #edf5ed;
+    color: #426b42;
+    padding: 12px;
+    font-size: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.aurel-login-error {
+    color: #b33b32;
+    font-size: 12px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* FORM FIELDS */
+
+.aurel-login-field {
+    margin-bottom: 22px;
+}
+
+.aurel-login-field label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.aurel-login-field input {
+    width: 100%;
+    height: 49px;
+    box-sizing: border-box;
+    border: 1px solid #dedbd5;
+    border-radius: 0;
+    background: transparent;
+    padding: 0 15px;
+    outline: none;
+    font-size: 13px;
+    color: #292929;
+    transition: border-color 0.25s ease;
+}
+
+.aurel-login-field input:focus {
+    border-color: #8b765d;
+}
+
+.aurel-login-field input:focus-visible {
+    outline: 1px solid #8b765d;
+    outline-offset: 2px;
+}
+
+/* LOGIN BUTTON */
+
+.aurel-login-button {
+    width: 100%;
+    height: 51px;
+    border: none;
+    border-radius: 0;
+    background: #292929;
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.25s ease, opacity 0.25s ease;
+}
+
+.aurel-login-button:hover:not(:disabled) {
+    background: #8b765d;
+}
+
+.aurel-login-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* REGISTER LINK */
+
+.aurel-login-register {
+    text-align: center;
+    margin-top: 28px;
+    color: #777;
+    font-size: 12px;
+}
+
+.aurel-login-register a {
+    color: #292929;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-weight: 600;
+    margin-left: 4px;
+    transition: color 0.25s ease;
+}
+
+.aurel-login-register a:hover {
+    color: #8b765d;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.aurel-login-page a:focus-visible,
+.aurel-login-page button:focus-visible {
+    outline: 2px solid #8b765d;
+    outline-offset: 4px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .aurel-login-page {
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    .aurel-login-visual {
+        display: none;
+    }
+
+    .aurel-login-content {
+        width: 100%;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 30px 25px;
+    }
+
+    .aurel-login-home {
+        top: 25px;
+        right: 25px;
+    }
+
+    .aurel-login-wordmark {
+        margin-bottom: 45px;
+    }
+
+    .aurel-login-heading {
+        font-size: 34px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .aurel-login-page *,
+    .aurel-login-page *::before,
+    .aurel-login-page *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

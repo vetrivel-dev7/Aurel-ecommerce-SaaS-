@@ -1,0 +1,507 @@
+/* AUREL COLLECTIONS PAGE */
+
+.aurel-collections-page {
+    background: #f8f7f4;
+    color: #292929;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.aurel-collections-announcement {
+    background: #292929;
+    color: #fff;
+    text-align: center;
+    padding: 11px;
+    font-size: 11px;
+    letter-spacing: 1.7px;
+}
+
+/* HERO */
+
+.aurel-collections-hero {
+    height: 570px;
+    margin: 25px 35px 110px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    background: #aaa;
+}
+
+.aurel-collections-hero-image {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(0, 0, 0, .24),
+            rgba(0, 0, 0, .4)),
+        url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=2000") center 35% / cover no-repeat;
+    will-change: transform;
+}
+
+.aurel-collections-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 25px;
+}
+
+.aurel-collections-hero-content>p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.aurel-collections-hero-content h1 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(55px, 7vw, 90px);
+    font-weight: 400;
+    line-height: 1.08;
+    margin-bottom: 22px;
+}
+
+.aurel-collections-hero-content h1 em {
+    font-weight: 400;
+}
+
+.aurel-collections-hero-content>span {
+    display: block;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+    color: rgba(255, 255, 255, .9);
+}
+
+.aurel-collections-hero-content button {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, .8);
+    padding: 17px 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .4s ease;
+}
+
+.aurel-collections-hero-content button:hover {
+    background: white;
+    color: #292929;
+}
+
+.aurel-collections-hero-index {
+    position: absolute;
+    bottom: 27px;
+    right: 32px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* SECTION HEADINGS */
+
+.aurel-collections-categories,
+.aurel-collections-products {
+    padding: 0 5%;
+    margin-bottom: 125px;
+    scroll-margin-top: 100px;
+}
+
+.aurel-collections-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 42px;
+}
+
+.aurel-collections-section-heading>div>p {
+    color: #9b8264;
+    font-size: 12px;
+    letter-spacing: 2.8px;
+    margin-bottom: 14px;
+}
+
+.aurel-collections-section-heading h2 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(38px, 4.5vw, 55px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.aurel-collections-section-heading h2 em {
+    font-weight: 400;
+}
+
+.aurel-collections-section-heading>span {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #888;
+    padding-bottom: 9px;
+}
+
+/* CATEGORY CARDS */
+
+.aurel-category-scroll {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    padding: 5px 3px 20px;
+    scrollbar-width: thin;
+    scrollbar-color: #b9ad9e transparent;
+    scroll-behavior: smooth;
+}
+
+.aurel-category-tile {
+    position: relative;
+    flex: 0 0 245px;
+    height: 350px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    cursor: pointer;
+    background: #e9e6e0;
+    text-align: left;
+    isolation: isolate;
+}
+
+.aurel-category-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .8s ease;
+}
+
+.aurel-category-tile::after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(transparent,
+            rgba(0, 0, 0, .55));
+    pointer-events: none;
+}
+
+.aurel-category-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    color: white;
+    z-index: 2;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.aurel-category-name {
+    position: absolute;
+    z-index: 2;
+    bottom: 23px;
+    left: 20px;
+    right: 20px;
+    color: white;
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aurel-category-name span {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    transition: transform .3s ease;
+}
+
+.aurel-category-tile:hover .aurel-category-name span {
+    transform: translate(4px, -4px);
+}
+
+.aurel-category-tile.is-selected {
+    outline: 3px solid #9b8264;
+    outline-offset: -3px;
+}
+
+/* PRODUCT GRID */
+
+.aurel-collections-reset {
+    border: none;
+    border-bottom: 1px solid #292929;
+    background: transparent;
+    padding: 0 0 8px;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    cursor: pointer;
+    color: #292929;
+    transition: color .3s ease;
+}
+
+.aurel-collections-reset:hover {
+    color: #9b8264;
+}
+
+.aurel-collections-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 45px 24px;
+}
+
+.aurel-collections-product {
+    min-width: 0;
+    cursor: pointer;
+}
+
+.aurel-collections-product-image {
+    position: relative;
+    height: 390px;
+    background: #eeece7;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.aurel-collections-product-image img {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .8s ease;
+    will-change: transform;
+}
+
+.aurel-collections-product:hover .aurel-collections-product-image img {
+    transform: scale(1.045);
+}
+
+.aurel-product-index {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    font-size: 11px;
+    color: white;
+    background: rgba(0, 0, 0, .35);
+    padding: 7px 9px;
+}
+
+.aurel-product-discover {
+    position: absolute;
+    z-index: 3;
+    bottom: 18px;
+    left: 18px;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity .35s ease, transform .35s ease;
+    pointer-events: none;
+}
+
+.aurel-collections-product:hover .aurel-product-discover {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.aurel-collections-product-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 19px;
+}
+
+.aurel-collections-product-info p {
+    color: #9b8264;
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.aurel-collections-product-info h3 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.aurel-collections-product-info>span {
+    font-size: 14px;
+    white-space: nowrap;
+    padding-top: 20px;
+}
+
+.aurel-collections-status {
+    text-align: center;
+    padding: 70px 20px;
+    color: #777;
+    font-size: 15px;
+}
+
+/* BOTTOM EDITORIAL */
+
+.aurel-collections-footer {
+    background: #eae6df;
+    padding: 110px 20px;
+    text-align: center;
+}
+
+.aurel-collections-footer>p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #927b60;
+    margin-bottom: 22px;
+}
+
+.aurel-collections-footer h2 {
+    font-family: var(--aurel-serif, Georgia, serif);
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 400;
+    margin-bottom: 22px;
+}
+
+.aurel-collections-footer>span {
+    font-size: 14px;
+    color: #777;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+    .aurel-collections-product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .aurel-collections-product-image {
+        height: 350px;
+    }
+}
+
+@media (max-width: 900px) {
+    .aurel-collections-hero {
+        height: 500px;
+    }
+
+    .aurel-collections-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aurel-collections-product-image {
+        height: 380px;
+    }
+
+    .aurel-category-tile {
+        flex-basis: 220px;
+        height: 320px;
+    }
+}
+
+@media (max-width: 600px) {
+    .aurel-collections-announcement {
+        font-size: 9px;
+        padding: 10px;
+    }
+
+    .aurel-collections-hero {
+        height: 460px;
+        margin: 15px 12px 75px;
+    }
+
+    .aurel-collections-hero-content h1 {
+        font-size: 49px;
+    }
+
+    .aurel-collections-hero-content>p {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .aurel-collections-hero-content>span {
+        font-size: 13px;
+    }
+
+    .aurel-collections-hero-index {
+        right: 17px;
+        bottom: 17px;
+    }
+
+    .aurel-collections-categories,
+    .aurel-collections-products {
+        padding: 0 18px;
+        margin-bottom: 85px;
+    }
+
+    .aurel-collections-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 28px;
+    }
+
+    .aurel-collections-section-heading h2 {
+        font-size: 37px;
+    }
+
+    .aurel-collections-section-heading>span {
+        display: none;
+    }
+
+    .aurel-category-tile {
+        flex-basis: 195px;
+        height: 275px;
+    }
+
+    .aurel-category-name {
+        font-size: 24px;
+    }
+
+    .aurel-collections-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 13px;
+    }
+
+    .aurel-collections-product-image {
+        height: 250px;
+    }
+
+    .aurel-collections-product-info {
+        flex-direction: column;
+        gap: 5px;
+        padding-top: 13px;
+    }
+
+    .aurel-collections-product-info p {
+        font-size: 9px;
+    }
+
+    .aurel-collections-product-info h3 {
+        font-size: 16px;
+    }
+
+    .aurel-collections-product-info>span {
+        font-size: 13px;
+        padding-top: 0;
+    }
+
+    .aurel-product-index {
+        top: 10px;
+        left: 10px;
+        font-size: 9px;
+    }
+
+    .aurel-product-discover {
+        opacity: 1;
+        transform: translateY(0);
+        font-size: 9px;
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .aurel-collections-reset {
+        font-size: 10px;
+    }
+
+    .aurel-collections-footer {
+        padding: 80px 18px;
+    }
+}

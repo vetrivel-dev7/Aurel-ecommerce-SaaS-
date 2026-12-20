@@ -1,0 +1,820 @@
+/* AUREL ORDERS MANAGEMENT */
+
+.aurel-orders-page {
+    min-height: 100vh;
+    background: #f7f6f2;
+    padding: 42px;
+    color: #25251f;
+    font-family: Arial, sans-serif;
+}
+
+.aurel-orders-page * {
+    box-sizing: border-box;
+}
+
+.aurel-orders-container {
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+.aurel-orders-breadcrumb {
+    display: flex;
+    gap: 12px;
+    color: #99968d;
+    font-size: 14px;
+    margin-bottom: 34px;
+}
+
+.aurel-orders-breadcrumb a {
+    color: #77746c;
+    text-decoration: none;
+    transition: color .25s ease;
+}
+
+.aurel-orders-breadcrumb a:hover {
+    color: #25251f;
+}
+
+.aurel-orders-header,
+.aurel-orders-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.aurel-orders-eyebrow {
+    color: #999184;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 12px;
+}
+
+.aurel-orders-header h1 {
+    font-family: Georgia, serif;
+    font-size: 44px;
+    font-weight: 400;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.aurel-orders-subtitle {
+    color: #88847c;
+    font-size: 16px;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.aurel-orders-refresh {
+    background: #292923;
+    color: white;
+    border: 0;
+    padding: 15px 23px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .25s ease;
+}
+
+.aurel-orders-refresh:hover {
+    background: #555247;
+}
+
+.aurel-orders-refresh:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.aurel-orders-stats {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 17px;
+    margin: 38px 0;
+}
+
+.aurel-orders-stat {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #eeece6;
+    padding: 24px 21px;
+    transition: box-shadow .3s ease, border-color .3s ease;
+}
+
+.aurel-orders-stat:hover {
+    border-color: #dcd8cd;
+    box-shadow: 0 12px 30px rgba(45, 42, 33, .045);
+}
+
+.aurel-orders-stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: #77746c;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.aurel-orders-stat-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: #f3f1eb;
+    display: grid;
+    place-items: center;
+    color: #625e51;
+    font-size: 19px;
+}
+
+.aurel-orders-stat h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin: 19px 0 7px;
+    line-height: 1.2;
+}
+
+.aurel-orders-stat p {
+    font-size: 13px;
+    color: #99958b;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.aurel-orders-list-section {
+    background: #fff;
+    border: 1px solid #eeece6;
+    padding: 34px;
+}
+
+.aurel-orders-list-heading {
+    margin-bottom: 27px;
+}
+
+.aurel-orders-list-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.aurel-orders-list-heading h2 span {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #aaa69d;
+}
+
+.aurel-orders-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 17px;
+    margin-bottom: 23px;
+}
+
+.aurel-orders-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 400px;
+    min-height: 48px;
+    background: #fcfbf8;
+    border: 1px solid #e7e4dc;
+    padding: 0 15px;
+    transition: border-color .25s ease;
+}
+
+.aurel-orders-search:focus-within {
+    border-color: #aaa496;
+}
+
+.aurel-orders-search span {
+    color: #898477;
+    font-size: 25px;
+}
+
+.aurel-orders-search input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    padding: 12px 0;
+    font-family: inherit;
+    font-size: 14px;
+    color: #39372f;
+}
+
+.aurel-orders-search input::placeholder {
+    color: #aaa69d;
+}
+
+.aurel-orders-filter {
+    min-width: 190px;
+    min-height: 48px;
+    border: 1px solid #e7e4dc;
+    background: #fcfbf8;
+    padding: 0 15px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+    outline: none;
+}
+
+.aurel-orders-filter:focus,
+.aurel-order-status-select:focus {
+    border-color: #aaa496;
+}
+
+.aurel-orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #c9c4b8 #f5f3ee;
+}
+
+.aurel-orders-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.aurel-orders-table th {
+    background: #f6f5f1;
+    color: #898477;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding: 18px 15px;
+    white-space: nowrap;
+}
+
+.aurel-orders-table td {
+    padding: 18px 15px;
+    border-bottom: 1px solid #efeee9;
+    font-size: 14px;
+    color: #66635b;
+    white-space: nowrap;
+}
+
+.aurel-orders-table tbody tr {
+    transition: background .2s ease;
+}
+
+.aurel-orders-table tbody tr:hover {
+    background: #fcfbf8;
+}
+
+.aurel-order-id {
+    font-weight: 700;
+    color: #37352e !important;
+}
+
+.aurel-order-customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.aurel-order-avatar {
+    flex-shrink: 0;
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #efede6;
+    color: #6d685a;
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.aurel-order-customer strong {
+    color: #39372f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.aurel-order-amount {
+    color: #34332d !important;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.aurel-order-status {
+    display: inline-block;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.aurel-order-status.pending {
+    background: #f8f0df;
+    color: #98733a;
+}
+
+.aurel-order-status.confirmed {
+    background: #e9eff7;
+    color: #56718e;
+}
+
+.aurel-order-status.shipped {
+    background: #eeeaf6;
+    color: #796494;
+}
+
+.aurel-order-status.delivered {
+    background: #edf3ec;
+    color: #587450;
+}
+
+.aurel-order-status.cancelled {
+    background: #f6e9e6;
+    color: #a45f53;
+}
+
+.aurel-order-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.aurel-order-status-select {
+    max-width: 145px;
+    min-height: 38px;
+    padding: 7px 9px;
+    background: #fcfbf8;
+    border: 1px solid #e7e4dc;
+    color: #56534b;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    cursor: pointer;
+}
+
+.aurel-order-status-select:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.aurel-order-cancel {
+    padding: 9px 13px;
+    background: #fff;
+    color: #a45f53;
+    border: 1px solid #ead8d4;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.aurel-order-cancel:hover {
+    background: #a45f53;
+    color: white;
+    border-color: #a45f53;
+}
+
+.aurel-order-cancelled-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #a45f53;
+}
+
+.aurel-orders-empty {
+    text-align: center;
+    padding: 50px !important;
+    color: #999 !important;
+    font-size: 15px !important;
+}
+
+.aurel-orders-footer {
+    padding: 27px 0;
+    text-align: center;
+    color: #aaa69d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.aurel-orders-footer span {
+    margin: 0 9px;
+}
+
+.aurel-orders-loading {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: #777;
+    background: #f7f6f2;
+    font-size: 15px;
+}
+
+.aurel-orders-spinner {
+    width: 32px;
+    height: 32px;
+    border: 2px solid #dedbd2;
+    border-top-color: #34332d;
+    border-radius: 50%;
+    animation: aurel-orders-spin .8s linear infinite;
+}
+
+@keyframes aurel-orders-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.aurel-orders-error {
+    max-width: 540px;
+    margin: 100px auto;
+    padding: 40px;
+    background: white;
+    text-align: center;
+    border: 1px solid #eeece6;
+}
+
+.aurel-orders-error h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.aurel-orders-error p {
+    color: #a45f53;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.aurel-orders-error button {
+    background: #292923;
+    color: white;
+    padding: 13px 23px;
+    border: 0;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background .25s ease;
+}
+
+.aurel-orders-error button:hover {
+    background: #555247;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+    .aurel-orders-page {
+        padding: 34px 26px;
+    }
+
+    .aurel-orders-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .aurel-orders-list-section {
+        padding: 27px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .aurel-orders-page {
+        padding: 25px 15px;
+    }
+
+    .aurel-orders-breadcrumb {
+        font-size: 13px;
+        margin-bottom: 27px;
+    }
+
+    .aurel-orders-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .aurel-orders-header h1 {
+        font-size: 36px;
+    }
+
+    .aurel-orders-subtitle {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .aurel-orders-refresh {
+        width: 100%;
+        min-height: 48px;
+        font-size: 14px;
+    }
+
+    .aurel-orders-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px;
+        margin: 27px 0;
+    }
+
+    .aurel-orders-stat {
+        padding: 17px 14px;
+    }
+
+    .aurel-orders-stat-top {
+        font-size: 13px;
+    }
+
+    .aurel-orders-stat-icon {
+        width: 31px;
+        height: 31px;
+        font-size: 17px;
+    }
+
+    .aurel-orders-stat h2 {
+        font-size: 31px;
+        margin: 15px 0 6px;
+    }
+
+    .aurel-orders-stat p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .aurel-orders-list-section {
+        padding: 23px 15px;
+    }
+
+    .aurel-orders-list-heading h2 {
+        font-size: 26px;
+    }
+
+    .aurel-orders-list-heading h2 span {
+        font-size: 14px;
+    }
+
+    .aurel-orders-toolbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .aurel-orders-search,
+    .aurel-orders-filter {
+        width: 100%;
+        min-width: 0;
+        min-height: 48px;
+    }
+
+    .aurel-orders-search input,
+    .aurel-orders-filter {
+        font-size: 14px;
+    }
+
+    .aurel-orders-table {
+        min-width: 950px;
+    }
+
+    .aurel-orders-table th {
+        font-size: 11px;
+        padding: 15px 12px;
+    }
+
+    .aurel-orders-table td {
+        font-size: 13px;
+        padding: 15px 12px;
+    }
+
+    .aurel-orders-footer {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        line-height: 1.8;
+    }
+
+    .aurel-orders-error {
+        margin: 65px auto;
+        padding: 27px 20px;
+    }
+
+    .aurel-orders-error h2 {
+        font-size: 25px;
+    }
+
+    .aurel-orders-error p {
+        font-size: 14px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .aurel-orders-page {
+        padding: 22px 11px;
+    }
+
+    .aurel-orders-header h1 {
+        font-size: 33px;
+    }
+
+    .aurel-orders-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .aurel-orders-stat {
+        padding: 19px;
+    }
+
+    .aurel-orders-stat h2 {
+        font-size: 30px;
+    }
+
+    .aurel-orders-list-section {
+        padding: 20px 11px;
+    }
+}
+
+
+/* VIEW ORDER ITEMS BUTTON */
+
+.aurel-order-view-items {
+    min-height: 38px;
+    padding: 9px 13px;
+    background: #afaeae;
+    color: #fff;
+    border: 1px solid #292923;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.aurel-order-view-items:hover {
+    background: #555247;
+    border-color: #555247;
+}
+
+/* EXPANDED ORDER DETAILS */
+
+.aurel-admin-order-details {
+    padding: 25px;
+    background: #f9f8f5;
+    border: 1px solid #eeece6;
+    white-space: normal;
+}
+
+.aurel-admin-order-details h3 {
+    margin: 0 0 20px;
+    color: #34332d;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.aurel-admin-order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.aurel-admin-order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 20px;
+    background: #fff;
+    border: 1px solid #eeece6;
+}
+
+.aurel-admin-order-item-info {
+    min-width: 0;
+}
+
+.aurel-admin-order-item-info strong {
+    display: block;
+    color: #39372f;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.aurel-admin-order-variant {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #898477;
+    font-size: 13px;
+}
+
+.aurel-admin-order-item-meta {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+    color: #77746c;
+    font-size: 13px;
+}
+
+.aurel-admin-order-item-meta strong {
+    color: #34332d;
+    font-size: 14px;
+    font-weight: 700;
+    min-width: 95px;
+    text-align: right;
+}
+
+.aurel-admin-order-details-total {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 35px;
+    padding: 20px 5px 0;
+    margin-top: 15px;
+    border-top: 1px solid #dedbd2;
+    color: #77746c;
+    font-size: 14px;
+}
+
+.aurel-admin-order-details-total strong {
+    color: #292923;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.aurel-admin-order-details p {
+    color: #898477;
+    font-size: 14px;
+}
+
+.aurel-admin-order-details button {
+    padding: 9px 16px;
+    background: #111110;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* ORDER DETAILS MOBILE */
+
+@media (max-width: 700px) {
+    .aurel-order-actions {
+        flex-wrap: wrap;
+    }
+
+    .aurel-admin-order-details {
+        padding: 17px 12px;
+    }
+
+    .aurel-admin-order-details h3 {
+        font-size: 21px;
+    }
+
+    .aurel-admin-order-item {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding: 16px;
+    }
+
+    .aurel-admin-order-item-meta {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .aurel-admin-order-item-meta strong {
+        min-width: auto;
+        text-align: left;
+    }
+
+    .aurel-admin-order-variant {
+        gap: 10px;
+    }
+
+    .aurel-admin-order-details-total {
+        gap: 15px;
+        justify-content: space-between;
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .aurel-orders-page *,
+    .aurel-orders-page *::before,
+    .aurel-orders-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

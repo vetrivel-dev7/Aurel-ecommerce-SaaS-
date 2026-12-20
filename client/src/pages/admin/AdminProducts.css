@@ -1,0 +1,886 @@
+/* AUREL PRODUCTS MANAGEMENT */
+
+.aurel-products-page {
+    min-height: 100vh;
+    background: #f7f6f2;
+    padding: 40px 42px;
+    color: #25251f;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.aurel-products-page * {
+    box-sizing: border-box;
+}
+
+.aurel-products-container {
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+.aurel-products-breadcrumb {
+    display: flex;
+    gap: 12px;
+    color: #99968d;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.aurel-products-breadcrumb a {
+    color: #77746c;
+    text-decoration: none;
+}
+
+.aurel-products-header,
+.aurel-product-section-heading,
+.aurel-product-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.aurel-products-eyebrow {
+    color: #999184;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 12px;
+}
+
+.aurel-products-header h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.aurel-products-subtitle {
+    color: #88847c;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 11px;
+}
+
+.aurel-products-add-button {
+    background: #292923;
+    color: white;
+    border: 0;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: .3px;
+    transition: background .25s ease;
+}
+
+.aurel-products-add-button:hover,
+.aurel-product-submit:hover {
+    background: #555247;
+}
+
+.aurel-products-add-button span {
+    font-size: 21px;
+    margin-right: 8px;
+}
+
+.aurel-products-message {
+    background: #eeece5;
+    border-left: 3px solid #77715f;
+    padding: 16px 19px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.aurel-products-message button {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.aurel-products-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 36px 0;
+}
+
+.aurel-products-stat {
+    background: #fff;
+    border: 1px solid #eeece6;
+    padding: 25px;
+    transition: box-shadow .3s ease, border-color .3s ease;
+}
+
+.aurel-products-stat:hover {
+    border-color: #dedbd2;
+    box-shadow: 0 12px 30px rgba(37, 37, 31, 0.045);
+}
+
+.aurel-products-stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #77746c;
+    font-size: 14px;
+}
+
+.aurel-products-stat-icon {
+    width: 36px;
+    height: 36px;
+    background: #f3f1eb;
+    display: grid;
+    place-items: center;
+    color: #625e51;
+    font-size: 19px;
+}
+
+.aurel-products-stat h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin: 19px 0 7px;
+}
+
+.aurel-products-stat p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #99958c;
+    margin: 0;
+}
+
+.aurel-product-form-section,
+.aurel-products-list-section {
+    background: #fff;
+    border: 1px solid #eeece6;
+    padding: 34px;
+    margin-bottom: 28px;
+}
+
+.aurel-product-section-heading {
+    padding-bottom: 26px;
+    border-bottom: 1px solid #efeee9;
+    margin-bottom: 27px;
+}
+
+.aurel-product-section-heading h2,
+.aurel-product-list-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.aurel-products-cancel {
+    background: transparent;
+    border: 1px solid #dedbd2;
+    padding: 12px 17px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background .25s ease;
+}
+
+.aurel-products-cancel:hover {
+    background: #f4f2ec;
+}
+
+.aurel-product-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.aurel-product-field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.aurel-product-field label {
+    font-size: 14px;
+    color: #56534b;
+    font-weight: 600;
+}
+
+.aurel-product-field input,
+.aurel-product-field select,
+.aurel-product-field textarea {
+    width: 100%;
+    background: #fcfbf8;
+    border: 1px solid #e7e4dc;
+    padding: 15px 16px;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #333;
+    outline: none;
+    transition: border .2s ease, box-shadow .2s ease;
+}
+
+.aurel-product-field input:focus,
+.aurel-product-field select:focus,
+.aurel-product-field textarea:focus {
+    border-color: #8b8576;
+    box-shadow: 0 0 0 3px rgba(139, 133, 118, 0.09);
+}
+
+.aurel-product-field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.aurel-product-full {
+    grid-column: 1 / -1;
+}
+
+.aurel-product-upload-area {
+    position: relative;
+    min-height: 145px;
+    border: 1px dashed #d4d0c5;
+    background: #fcfbf8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    transition: background .25s ease, border-color .25s ease;
+}
+
+.aurel-product-upload-area:hover {
+    background: #f7f5ef;
+    border-color: #aaa393;
+}
+
+.aurel-product-upload-area input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.aurel-product-upload-area strong {
+    display: block;
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.aurel-product-upload-area p {
+    color: #99958c;
+    font-size: 13px;
+    margin: 0;
+}
+
+.aurel-upload-icon {
+    font-size: 28px;
+    color: #77715f;
+}
+
+.aurel-upload-status {
+    font-size: 14px;
+    color: #77715f;
+    margin-top: 12px;
+}
+
+.aurel-product-preview {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #77715f;
+}
+
+.aurel-product-preview img {
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    border: 1px solid #eee;
+}
+
+.aurel-product-form-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.aurel-product-submit,
+.aurel-product-secondary {
+    border: 0;
+    padding: 15px 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background .2s ease, opacity .2s ease;
+}
+
+.aurel-product-submit {
+    background: #292923;
+    color: white;
+}
+
+.aurel-product-submit:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.aurel-product-secondary {
+    background: #f1efe9;
+    color: #454239;
+}
+
+.aurel-product-secondary:hover {
+    background: #e8e5dc;
+}
+
+.aurel-product-list-heading {
+    margin-bottom: 25px;
+}
+
+.aurel-product-list-heading h2 span {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #99958c;
+}
+
+.aurel-products-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.aurel-products-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 360px;
+    background: #fcfbf8;
+    border: 1px solid #e7e4dc;
+    padding: 0 15px;
+}
+
+.aurel-products-search span {
+    color: #898477;
+    font-size: 25px;
+}
+
+.aurel-products-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    padding: 14px 0;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.aurel-products-filter {
+    min-width: 200px;
+    border: 1px solid #e7e4dc;
+    background: #fcfbf8;
+    padding: 0 15px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #555;
+}
+
+.aurel-products-table-wrapper {
+    overflow-x: auto;
+}
+
+.aurel-products-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 850px;
+}
+
+.aurel-products-table th {
+    background: #f6f5f1;
+    color: #898477;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding: 18px 15px;
+}
+
+.aurel-products-table td {
+    padding: 17px 15px;
+    border-bottom: 1px solid #efeee9;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #66635b;
+}
+
+.aurel-products-table tbody tr {
+    transition: background .25s ease;
+}
+
+.aurel-products-table tbody tr:hover {
+    background: #fcfbf8;
+}
+
+.aurel-product-table-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 210px;
+}
+
+.aurel-product-table-info img,
+.aurel-product-no-image {
+    width: 54px;
+    height: 62px;
+    object-fit: cover;
+    background: #f2f0e9;
+    flex-shrink: 0;
+}
+
+.aurel-product-no-image {
+    display: grid;
+    place-items: center;
+    font-size: 16px;
+}
+
+.aurel-product-table-info strong,
+.aurel-product-table-info span {
+    display: block;
+}
+
+.aurel-product-table-info strong {
+    color: #333129;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.aurel-product-table-info span {
+    color: #99958c;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.aurel-product-price {
+    color: #34332d !important;
+    font-weight: 600;
+}
+
+.aurel-product-status {
+    display: inline-block;
+    padding: 7px 11px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.aurel-product-status.available {
+    background: #edf3ec;
+    color: #587450;
+}
+
+.aurel-product-status.low {
+    background: #f8f0df;
+    color: #98733a;
+}
+
+.aurel-product-status.out {
+    background: #f6e9e6;
+    color: #a45f53;
+}
+
+.aurel-product-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.aurel-product-actions button {
+    padding: 9px 13px;
+    font-size: 12px;
+    cursor: pointer;
+    border: 1px solid #e5e2da;
+    background: #fff;
+    transition: .2s ease;
+}
+
+.aurel-product-edit:hover {
+    background: #292923;
+    color: white;
+}
+
+.aurel-product-delete {
+    color: #a45f53;
+}
+
+.aurel-product-delete:hover {
+    background: #a45f53;
+    color: white;
+    border-color: #a45f53;
+}
+
+.aurel-products-empty {
+    text-align: center;
+    padding: 45px !important;
+    color: #999 !important;
+    font-size: 15px !important;
+}
+
+.aurel-products-footer {
+    padding: 23px 0;
+    text-align: center;
+    color: #99958c;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.aurel-products-footer span {
+    margin: 0 9px;
+}
+
+.aurel-products-loading {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: #777;
+    background: #f7f6f2;
+    font-size: 15px;
+}
+
+.aurel-products-spinner {
+    width: 30px;
+    height: 30px;
+    border: 2px solid #dedbd2;
+    border-top-color: #34332d;
+    border-radius: 50%;
+    animation: aurel-product-spin .8s linear infinite;
+}
+
+@keyframes aurel-product-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .aurel-products-page {
+        padding: 30px 22px;
+    }
+
+    .aurel-products-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .aurel-product-form-section,
+    .aurel-products-list-section {
+        padding: 27px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .aurel-products-page {
+        padding: 23px 15px;
+    }
+
+    .aurel-products-breadcrumb {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .aurel-products-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aurel-products-header h1 {
+        font-size: 35px;
+    }
+
+    .aurel-products-subtitle {
+        font-size: 14px;
+    }
+
+    .aurel-products-add-button {
+        width: 100%;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .aurel-products-stats {
+        gap: 11px;
+        margin: 27px 0;
+    }
+
+    .aurel-products-stat {
+        padding: 17px;
+    }
+
+    .aurel-products-stat-top {
+        font-size: 13px;
+    }
+
+    .aurel-products-stat h2 {
+        font-size: 29px;
+    }
+
+    .aurel-products-stat p {
+        font-size: 12px;
+    }
+
+    .aurel-product-form-section,
+    .aurel-products-list-section {
+        padding: 22px 16px;
+        margin-bottom: 20px;
+    }
+
+    .aurel-product-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aurel-product-form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .aurel-product-full {
+        grid-column: auto;
+    }
+
+    .aurel-product-field label {
+        font-size: 14px;
+    }
+
+    .aurel-product-field input,
+    .aurel-product-field select,
+    .aurel-product-field textarea {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    .aurel-product-section-heading h2,
+    .aurel-product-list-heading h2 {
+        font-size: 25px;
+    }
+
+    .aurel-products-toolbar {
+        flex-direction: column;
+    }
+
+    .aurel-products-search,
+    .aurel-products-filter {
+        width: 100%;
+        min-width: 0;
+        min-height: 48px;
+        box-sizing: border-box;
+    }
+
+    .aurel-products-search input,
+    .aurel-products-filter {
+        font-size: 14px;
+    }
+
+    .aurel-product-form-actions {
+        flex-direction: column;
+    }
+
+    .aurel-product-submit,
+    .aurel-product-secondary {
+        width: 100%;
+        padding: 15px;
+        font-size: 14px;
+    }
+
+    .aurel-products-message {
+        font-size: 14px;
+    }
+
+    .aurel-products-footer {
+        font-size: 11px;
+        letter-spacing: 1.3px;
+    }
+}
+
+
+/* =================================
+   AUREL SIZE & COLOUR INVENTORY
+================================= */
+
+.aurel-variant-stock-total {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    background: #f7f5f0;
+    border: 1px solid #e8e3d9;
+}
+
+.aurel-variant-stock-total strong {
+    color: #292923;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.aurel-variant-stock-total span {
+    color: #898477;
+    font-size: 12px;
+}
+
+.aurel-variant-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.aurel-variant-heading>div>label {
+    display: block;
+    color: #34332d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.aurel-variant-heading p {
+    margin: 7px 0 0;
+    color: #898477;
+    font-size: 13px;
+}
+
+.aurel-variant-heading>span {
+    padding: 8px 12px;
+    background: #f3f0e9;
+    color: #8e7958;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+}
+
+.aurel-variant-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e9e5dc;
+    background: #fff;
+}
+
+.aurel-variant-table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.aurel-variant-table th {
+    padding: 16px 12px;
+    background: #f7f5f0;
+    color: #777267;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    white-space: nowrap;
+}
+
+.aurel-variant-table td {
+    padding: 12px;
+    border-top: 1px solid #eeece6;
+}
+
+.aurel-variant-table td:first-child,
+.aurel-variant-table tfoot th:first-child {
+    text-align: left;
+    padding-left: 20px;
+}
+
+.aurel-variant-size {
+    display: inline-flex;
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    background: #292923;
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+}
+
+.aurel-variant-table td input {
+    width: 75px;
+    height: 39px;
+    padding: 7px;
+    border: 1px solid #e5e0d6;
+    background: #fff;
+    color: #292923;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    outline: none;
+    transition: border-color 0.25s ease, background 0.25s ease;
+}
+
+.aurel-variant-table td input:focus {
+    border-color: #a48c69;
+    background: #fbfaf7;
+}
+
+.aurel-variant-row-total {
+    color: #8e7958;
+    font-size: 14px;
+}
+
+.aurel-variant-table tfoot th {
+    border-top: 1px solid #e5e0d6;
+    background: #f3f0e9;
+    color: #34332d;
+    font-size: 12px;
+}
+
+.aurel-variant-note {
+    margin: 12px 0 0;
+    color: #898477;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .aurel-variant-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .aurel-variant-stock-total {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .aurel-variant-table th {
+        padding: 13px 9px;
+    }
+
+    .aurel-variant-table td {
+        padding: 10px 8px;
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .aurel-products-page *,
+    .aurel-products-page *::before,
+    .aurel-products-page *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

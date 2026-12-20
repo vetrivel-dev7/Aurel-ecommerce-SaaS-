@@ -1,0 +1,838 @@
+/* =========================================
+   AUREL PROFILE PAGE
+========================================= */
+
+.aurel-profile-page {
+    min-height: 100vh;
+    background: #f8f7f3;
+    color: #292720;
+    font-family: var(--aurel-sans, 'Manrope', sans-serif);
+    overflow: hidden;
+}
+
+.aurel-profile-page * {
+    box-sizing: border-box;
+}
+
+/* NAVIGATION */
+
+.aurel-profile-nav {
+    min-height: 82px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e7e4dc;
+    background: #f8f7f3;
+}
+
+.aurel-profile-logo {
+    color: #292720;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.aurel-profile-logo span {
+    color: #a68d68;
+}
+
+.aurel-profile-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.aurel-profile-nav-links a {
+    color: #555148;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    transition: color .3s ease;
+}
+
+.aurel-profile-nav-links a:hover {
+    color: #a68d68;
+}
+
+/* PAGE CONTENT */
+
+.aurel-profile-main {
+    width: min(1240px, 88%);
+    margin: 0 auto;
+}
+
+.aurel-profile-heading {
+    padding: 85px 0 55px;
+    text-align: center;
+}
+
+.aurel-profile-heading>p,
+.aurel-profile-section-heading>div>p {
+    color: #a18b6c;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+.aurel-profile-heading h1 {
+    margin: 16px 0;
+    color: #292720;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: clamp(44px, 5vw, 68px);
+    font-weight: 400;
+    letter-spacing: -1.5px;
+}
+
+.aurel-profile-heading>span {
+    color: #858177;
+    font-size: 15px;
+    letter-spacing: .3px;
+}
+
+/* PROFILE OVERVIEW */
+
+.aurel-profile-overview {
+    min-height: 245px;
+    padding: 42px 50px;
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    background: #292720;
+    color: #f8f6ef;
+}
+
+.aurel-profile-photo-area {
+    flex-shrink: 0;
+}
+
+.aurel-profile-photo {
+    width: 125px;
+    height: 125px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #a99b81;
+    border-radius: 50%;
+    background: #e8e2d6;
+}
+
+.aurel-profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.aurel-profile-photo svg {
+    width: 48px;
+    height: 48px;
+    fill: none;
+    stroke: #746b5b;
+    stroke-width: 1.1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.aurel-profile-file-input {
+    display: none;
+}
+
+.aurel-profile-user-details {
+    flex: 1;
+}
+
+.aurel-profile-eyebrow {
+    margin: 0 0 12px;
+    color: #bba989;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.aurel-profile-user-details h2 {
+    margin: 0 0 9px;
+    color: #f8f6ef;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.aurel-profile-email {
+    margin: 0;
+    color: #c5c0b4;
+    font-size: 14px;
+}
+
+.aurel-profile-photo-actions {
+    display: flex;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.aurel-profile-photo-actions button {
+    padding: 0 0 6px;
+    border: none;
+    border-bottom: 1px solid #bba989;
+    background: transparent;
+    color: #d4c3a3;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    transition: color .3s ease;
+}
+
+.aurel-profile-photo-actions button:hover {
+    color: #fff;
+}
+
+.aurel-profile-photo-actions .aurel-profile-remove-photo {
+    color: #c69b91;
+    border-color: #c69b91;
+}
+
+.aurel-profile-photo-note {
+    display: block;
+    margin-top: 12px;
+    color: #a7a195;
+    font-size: 11px;
+}
+
+.aurel-profile-member-mark {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #bba989;
+}
+
+.aurel-profile-member-mark span {
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 37px;
+}
+
+.aurel-profile-member-mark p {
+    font-size: 10px;
+    line-height: 1.7;
+    letter-spacing: 1px;
+}
+
+/* SECTION HEADINGS */
+
+.aurel-profile-personal,
+.aurel-profile-address-section {
+    padding: 65px 0;
+    border-bottom: 1px solid #e3dfd5;
+}
+
+.aurel-profile-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.aurel-profile-section-heading>div>p {
+    margin: 0 0 11px;
+}
+
+.aurel-profile-section-heading h2 {
+    margin: 0;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 36px;
+    font-weight: 400;
+}
+
+/* PERSONAL INFORMATION */
+
+.aurel-profile-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.aurel-profile-info-item {
+    padding: 27px 28px;
+    border: 1px solid #e5e1d8;
+    background: #fbfaf7;
+    transition: border-color .35s ease, box-shadow .35s ease;
+}
+
+.aurel-profile-info-item:hover {
+    border-color: #b9a789;
+    box-shadow: 0 12px 30px rgba(41, 39, 32, .04);
+}
+
+.aurel-profile-info-item span {
+    color: #a18b6c;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.aurel-profile-info-item p {
+    margin: 14px 0 0;
+    color: #35332c;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.aurel-profile-success-message {
+    margin-top: 20px;
+    color: #60785b;
+    font-size: 14px;
+}
+
+/* ADDRESS SECTION */
+
+.aurel-profile-address-count {
+    color: #a18b6c;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.aurel-profile-address-layout {
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+    align-items: start;
+    gap: 50px;
+}
+
+.aurel-profile-address-form,
+.aurel-profile-saved-addresses {
+    min-width: 0;
+}
+
+.aurel-profile-form-heading {
+    margin-bottom: 28px;
+}
+
+.aurel-profile-form-heading>span {
+    color: #a18b6c;
+    font-size: 11px;
+    letter-spacing: 1.7px;
+}
+
+.aurel-profile-form-heading h3 {
+    margin: 11px 0 0;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 29px;
+    font-weight: 400;
+}
+
+/* ADDRESS FORM */
+
+.aurel-profile-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 23px 17px;
+}
+
+.aurel-profile-field {
+    min-width: 0;
+}
+
+.aurel-profile-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.aurel-profile-field label {
+    display: block;
+    margin-bottom: 10px;
+    color: #827967;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+}
+
+.aurel-profile-field input {
+    width: 100%;
+    height: 51px;
+    padding: 0 15px;
+    outline: none;
+    border: 1px solid #dedbd2;
+    border-radius: 0;
+    background: #fbfaf7;
+    color: #292720;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color .3s ease, background .3s ease;
+}
+
+.aurel-profile-field input:focus {
+    border-color: #a18b6c;
+    background: #fff;
+}
+
+.aurel-profile-field input::placeholder {
+    color: #aaa69c;
+    font-size: 13px;
+}
+
+.aurel-profile-form-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.aurel-profile-save-button {
+    min-height: 53px;
+    padding: 0 28px;
+    border: 1px solid #292720;
+    background: #292720;
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.aurel-profile-save-button:hover {
+    background: transparent;
+    color: #292720;
+}
+
+.aurel-profile-save-button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.aurel-profile-cancel-button {
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #aaa398;
+    background: transparent;
+    color: #777064;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+}
+
+/* SAVED ADDRESS CARDS */
+
+.aurel-profile-address-list {
+    display: grid;
+    gap: 17px;
+}
+
+.aurel-profile-address-card {
+    padding: 26px;
+    border: 1px solid #e2ded4;
+    background: #fbfaf7;
+    transition: border-color .35s ease, box-shadow .35s ease;
+}
+
+.aurel-profile-address-card:hover {
+    border-color: #b9a789;
+    box-shadow: 0 12px 30px rgba(41, 39, 32, .04);
+}
+
+.aurel-profile-address-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #a18b6c;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.aurel-profile-address-card-top span:last-child {
+    font-size: 23px;
+}
+
+.aurel-profile-address-card h4 {
+    margin: 19px 0 6px;
+    color: #302e27;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.aurel-profile-address-phone {
+    margin: 0;
+    color: #817b70;
+    font-size: 14px;
+}
+
+.aurel-profile-address-text {
+    margin: 17px 0 0;
+    color: #5f5b52;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.aurel-profile-address-actions {
+    display: flex;
+    gap: 24px;
+    margin-top: 22px;
+}
+
+.aurel-profile-address-actions button {
+    padding: 0 0 5px;
+    border: none;
+    border-bottom: 1px solid #a18b6c;
+    background: transparent;
+    color: #887454;
+    font-size: 11px;
+    letter-spacing: 1.3px;
+    cursor: pointer;
+    transition: color .3s ease;
+}
+
+.aurel-profile-address-actions button:hover {
+    color: #292720;
+}
+
+.aurel-profile-address-actions button:last-child {
+    color: #a14f45;
+    border-color: #a14f45;
+}
+
+.aurel-profile-address-empty {
+    min-height: 200px;
+    padding: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2ded4;
+    text-align: center;
+}
+
+.aurel-profile-empty-icon {
+    color: #a18b6c;
+    font-size: 35px;
+}
+
+.aurel-profile-address-empty h4 {
+    margin: 14px 0 6px;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.aurel-profile-address-empty p {
+    color: #858075;
+    font-size: 14px;
+}
+
+/* LOGOUT */
+
+.aurel-profile-logout-section {
+    padding: 45px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e3dfd5;
+}
+
+.aurel-profile-logout-section p {
+    margin: 0 0 9px;
+    color: #a18b6c;
+    font-size: 11px;
+    letter-spacing: 1.6px;
+}
+
+.aurel-profile-logout-section h3 {
+    margin: 0;
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.aurel-profile-logout-section button {
+    padding: 15px 27px;
+    border: 1px solid #a14f45;
+    background: transparent;
+    color: #a14f45;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.aurel-profile-logout-section button:hover {
+    background: #a14f45;
+    color: #fff;
+}
+
+/* FOOTER */
+
+.aurel-profile-footer {
+    padding: 40px 7%;
+    text-align: center;
+}
+
+.aurel-profile-footer span {
+    font-family: var(--aurel-serif, 'Playfair Display', serif);
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.aurel-profile-footer p {
+    color: #898477;
+    font-size: 13px;
+    letter-spacing: .3px;
+}
+
+/* TOAST */
+
+.aurel-profile-toast {
+    position: fixed;
+    top: 100px;
+    right: 30px;
+    z-index: 9999;
+    max-width: calc(100vw - 30px);
+    padding: 17px 24px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: #292720;
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: .4px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .12);
+}
+
+.aurel-profile-toast.is-error {
+    background: #853e37;
+}
+
+.aurel-profile-toast-icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #bba989;
+    border-radius: 50%;
+    color: #d7cbb2;
+}
+
+/* LOADING */
+
+.aurel-profile-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    background: #f8f7f3;
+    color: #777064;
+    font-size: 15px;
+}
+
+.aurel-profile-loading button {
+    padding: 13px 25px;
+    border: 1px solid #292720;
+    background: #292720;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+}
+
+.aurel-profile-spinner {
+    width: 30px;
+    height: 30px;
+    border: 2px solid #e2ded4;
+    border-top-color: #a18b6c;
+    border-radius: 50%;
+    animation: aurelProfileSpin .8s linear infinite;
+}
+
+@keyframes aurelProfileSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .aurel-profile-address-layout {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .aurel-profile-member-mark {
+        display: none;
+    }
+
+    .aurel-profile-main {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .aurel-profile-nav {
+        min-height: 70px;
+        padding: 0 5%;
+    }
+
+    .aurel-profile-logo {
+        font-size: 25px;
+    }
+
+    .aurel-profile-nav-links {
+        gap: 15px;
+    }
+
+    .aurel-profile-nav-links a {
+        font-size: 10px;
+        letter-spacing: .8px;
+    }
+
+    .aurel-profile-main {
+        width: 90%;
+    }
+
+    .aurel-profile-heading {
+        padding: 58px 0 38px;
+    }
+
+    .aurel-profile-heading h1 {
+        font-size: 46px;
+    }
+
+    .aurel-profile-heading>span {
+        font-size: 13px;
+    }
+
+    .aurel-profile-overview {
+        padding: 28px 20px;
+        gap: 18px;
+    }
+
+    .aurel-profile-photo {
+        width: 85px;
+        height: 85px;
+    }
+
+    .aurel-profile-photo svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .aurel-profile-user-details h2 {
+        font-size: 25px;
+        overflow-wrap: anywhere;
+    }
+
+    .aurel-profile-email {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .aurel-profile-photo-note {
+        max-width: 210px;
+        line-height: 1.6;
+    }
+
+    .aurel-profile-personal,
+    .aurel-profile-address-section {
+        padding: 45px 0;
+    }
+
+    .aurel-profile-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .aurel-profile-info-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .aurel-profile-info-item {
+        padding: 23px;
+    }
+
+    .aurel-profile-fields {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .aurel-profile-field.full-width {
+        grid-column: auto;
+    }
+
+    .aurel-profile-form-actions {
+        flex-wrap: wrap;
+    }
+
+    .aurel-profile-save-button {
+        flex: 1;
+    }
+
+    .aurel-profile-address-card {
+        padding: 22px;
+    }
+
+    .aurel-profile-logout-section {
+        gap: 15px;
+    }
+
+    .aurel-profile-logout-section h3 {
+        font-size: 20px;
+    }
+
+    .aurel-profile-logout-section button {
+        padding: 13px 16px;
+        flex-shrink: 0;
+    }
+
+    .aurel-profile-toast {
+        top: 85px;
+        right: 15px;
+        left: 15px;
+        justify-content: center;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+    .aurel-profile-nav-links {
+        gap: 10px;
+    }
+
+    .aurel-profile-nav-links a {
+        font-size: 9px;
+    }
+
+    .aurel-profile-overview {
+        align-items: flex-start;
+        gap: 13px;
+    }
+
+    .aurel-profile-photo {
+        width: 72px;
+        height: 72px;
+    }
+
+    .aurel-profile-user-details h2 {
+        font-size: 21px;
+    }
+
+    .aurel-profile-photo-actions {
+        gap: 13px;
+    }
+
+    .aurel-profile-photo-actions button {
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .aurel-profile-spinner {
+        animation-duration: 2s;
+    }
+
+    .aurel-profile-info-item,
+    .aurel-profile-address-card,
+    .aurel-profile-save-button,
+    .aurel-profile-logout-section button {
+        transition: none;
+    }
+}

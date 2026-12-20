@@ -1,0 +1,132 @@
+.store-settings-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 35px;
+    color: #222;
+}
+
+.store-settings-header {
+    margin-bottom: 40px;
+}
+
+.store-settings-header p {
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #888;
+    margin-bottom: 14px;
+}
+
+.store-settings-header h1 {
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.store-settings-header span {
+    font-size: 18px;
+    color: #777;
+}
+
+.store-settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.store-settings-section {
+    padding: 30px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+}
+
+.store-settings-section h2 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 28px;
+}
+
+.store-settings-section label {
+    display: block;
+    font-size: 17px;
+    font-weight: 500;
+    margin: 22px 0 10px;
+}
+
+.store-settings-section input,
+.store-settings-section textarea {
+    width: 100%;
+    padding: 15px 16px;
+    font-size: 17px;
+    font-family: inherit;
+    border: 1px solid #d8d8d8;
+    border-radius: 5px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.store-settings-section input:focus,
+.store-settings-section textarea:focus {
+    border-color: #555;
+}
+
+.store-settings-section textarea {
+    resize: vertical;
+}
+
+.store-settings-form button {
+    align-self: flex-start;
+    padding: 16px 35px;
+    background: #222;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.store-settings-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.store-settings-success,
+.store-settings-error {
+    font-size: 17px;
+    padding: 14px;
+    border-radius: 4px;
+}
+
+.store-settings-success {
+    color: #176b35;
+    background: #edf8f0;
+}
+
+.store-settings-error {
+    color: #b42318;
+    background: #fff0ef;
+}
+
+.store-settings-loading {
+    padding: 60px;
+    text-align: center;
+    font-size: 20px;
+}
+
+@media (max-width: 600px) {
+    .store-settings-page {
+        padding: 30px 18px;
+    }
+
+    .store-settings-header h1 {
+        font-size: 32px;
+    }
+
+    .store-settings-header span {
+        font-size: 16px;
+    }
+
+    .store-settings-section {
+        padding: 20px;
+    }
+}
