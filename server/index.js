@@ -30,6 +30,7 @@ const allowedOrigins = [
     'https://aurel-ecommerce-saa-nfye4lr7b-vetriveldev7-3135s-projects.vercel.app',
 ];
 
+
 app.use(cors({
     origin: (origin, callback) => {
         if (!origin || allowedOrigins.includes(origin)) {
@@ -38,9 +39,11 @@ app.use(cors({
 
         return callback(new Error('Not allowed by CORS'));
     },
-    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE'],
+    methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
 }));
+
+
 app.use(express.json({
     limit: '1mb'
 }));
