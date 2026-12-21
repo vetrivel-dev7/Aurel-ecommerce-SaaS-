@@ -27,6 +27,7 @@ const PORT = process.env.PORT || 5000;
 // Middleware
 const allowedOrigins = [
     'http://localhost:5173',
+    'https://aurel-ecommerce-saa-nfye4lr7b-vetriveldev7-3135s-projects.vercel.app',
 ];
 
 app.use(cors({
