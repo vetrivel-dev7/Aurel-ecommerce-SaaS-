@@ -306,12 +306,21 @@ const getAllProducts = async (filters = {}) => {
         values.push(filters.max_price);
     }
 
+    const limit = Math.min(
+        100,
+        Math.max(1, Math.floor(Number(filters.limit) || 10))
+    );
+
+    const offset = Math.max(
+        0,
+        Math.floor(Number(filters.offset) || 0)
+    );
+
     sql += ` ORDER BY products.created_at DESC LIMIT ? OFFSET ?`;
 
-    values.push(Number(filters.limit) || 10);
-    values.push(Number(filters.offset) || 0);
+    values.push(limit, offset);
 
-    const [rows] = await db.execute(sql, values);
+    const [rows] = await db.query(sql, values);
 
     const variantMap = await getVariantsByProductIds(
         rows.map(product => product.id)
