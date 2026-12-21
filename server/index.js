@@ -127,7 +127,7 @@ if (require.main === module) {
             console.log('MySQL database connected successfully!');
             connection.release();
         } catch (error) {
-            console.error('MySQL connection failed:', error.message);
+            console.error('MySQL connection failed:', error);
         }
     });
 }

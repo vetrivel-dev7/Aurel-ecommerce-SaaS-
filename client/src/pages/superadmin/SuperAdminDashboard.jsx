@@ -109,12 +109,14 @@ function SuperAdminDashboard() {
                 <div className="super-admin-table-wrapper">
                     <table>
                         <thead>
-                            <th>Store Name</th>
-                            <th>Owner</th>
-                            <th>Email</th>
-                            <th>Store Slug</th>
-                            <th>Status</th>
-                            <th>Action</th>
+                            <tr>
+                                <th>Store Name</th>
+                                <th>Owner</th>
+                                <th>Email</th>
+                                <th>Store Slug</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
                         </thead>
 
                         <tbody>

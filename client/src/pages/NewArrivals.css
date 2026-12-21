@@ -2,7 +2,7 @@
     background: #f8f7f4;
     color: #292929;
     min-height: 100vh;
-    overflow: hidden;
+    overflow: visible;
 }
 
 /* COMMON */
@@ -500,6 +500,282 @@
     font-size: 9px;
     letter-spacing: 1.3px;
     margin-top: 19px;
+}
+
+/* =================================
+   AUREL PREMIUM EDITORIAL FOOTER
+================================= */
+
+.aurel-footer {
+    background: #222220;
+    color: #f5f2ec;
+    padding: 55px 5% 0;
+    overflow: hidden;
+}
+
+.aurel-footer-top {
+    display: grid;
+    grid-template-columns: 0.95fr 1.6fr;
+    gap: 9%;
+    max-width: 1650px;
+    margin: 0 auto;
+}
+
+/* NEWSLETTER */
+
+.aurel-footer-newsletter h2 {
+    font-family: var(--aurel-serif);
+    font-size: clamp(23px, 2vw, 31px);
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 42px;
+}
+
+.aurel-footer-email-form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+    padding-bottom: 13px;
+}
+
+.aurel-footer-email-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-family: var(--aurel-sans);
+    font-size: 15px;
+}
+
+.aurel-footer-email-form input::placeholder {
+    color: #a7a6a2;
+}
+
+.aurel-footer-email-form button {
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.aurel-footer-email-form button:hover {
+    transform: translateX(7px);
+}
+
+.aurel-footer-newsletter-text {
+    max-width: 480px;
+    margin-top: 20px;
+    color: #a9a8a4;
+    font-family: var(--aurel-sans);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.aurel-footer-copyright {
+    margin-top: 55px;
+    color: #f5f2ec;
+    font-family: var(--aurel-sans);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* RIGHT CONTENT */
+
+.aurel-footer-tagline {
+    font-family: var(--aurel-serif);
+    font-size: clamp(21px, 2vw, 29px);
+    font-weight: 500;
+    line-height: 1.35;
+    margin-bottom: 48px;
+}
+
+.aurel-footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.aurel-footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 19px;
+}
+
+.aurel-footer-column h3 {
+    font-family: var(--aurel-sans);
+    color: #f5f2ec;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.aurel-footer-column a {
+    color: #a5a4a0;
+    font-family: var(--aurel-sans);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.aurel-footer-column a:hover {
+    color: #fff;
+}
+
+/* SOCIAL MARQUEE */
+
+.aurel-footer-marquee {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 75px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.aurel-footer-marquee-track {
+    display: flex;
+    width: max-content;
+}
+
+.aurel-footer-marquee-group {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding-right: 55px;
+    flex-shrink: 0;
+}
+
+.aurel-footer-marquee-group a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f5f2ec;
+    font-family: var(--aurel-serif);
+    font-size: 21px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.aurel-footer-marquee-group a:hover {
+    color: #c5ae91;
+}
+
+.aurel-footer-marquee-group svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+.aurel-footer-marquee-star {
+    color: #b8a58d;
+    font-size: 19px;
+}
+
+/* MEDIUM BRAND WORDMARK */
+
+.aurel-footer-wordmark {
+    padding: 45px 0 20px;
+    text-align: center;
+}
+
+.aurel-footer-wordmark h2 {
+    font-family: var(--aurel-serif);
+    font-size: clamp(85px, 15vw, 210px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -5px;
+    color: #f5f2ec;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .aurel-footer-top {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .aurel-footer-newsletter {
+        max-width: 600px;
+    }
+
+    .aurel-footer-links {
+        gap: 30px;
+    }
+
+    .aurel-footer-wordmark h2 {
+        font-size: 17vw;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .aurel-footer {
+        padding: 45px 6% 0;
+    }
+
+    .aurel-footer-newsletter h2 {
+        font-size: 25px;
+        margin-bottom: 30px;
+    }
+
+    .aurel-footer-newsletter-text {
+        font-size: 13px;
+    }
+
+    .aurel-footer-copyright {
+        margin-top: 35px;
+    }
+
+    .aurel-footer-tagline {
+        font-size: 23px;
+        margin-bottom: 35px;
+    }
+
+    .aurel-footer-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 20px;
+    }
+
+    .aurel-footer-column {
+        gap: 15px;
+    }
+
+    .aurel-footer-marquee {
+        margin-top: 55px;
+    }
+
+    .aurel-footer-marquee-group {
+        gap: 30px;
+        padding-right: 30px;
+    }
+
+    .aurel-footer-marquee-group a {
+        font-size: 17px;
+    }
+
+    .aurel-footer-wordmark {
+        padding: 45px 0 25px;
+    }
+
+    .aurel-footer-wordmark h2 {
+        font-size: 18vw;
+        letter-spacing: -2px;
+    }
 }
 
 

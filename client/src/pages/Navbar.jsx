@@ -192,6 +192,16 @@ function Navbar({ introComplete = true }) {
                     </nav>
                 )}
 
+                {isCustomer && (
+                    <Link
+                        to={storeSlug ? `${storeBase}/orders` : "/my-orders"}
+                        className="aurel-mobile-orders-link"
+                        onClick={closeMenu}
+                    >
+                        My Orders
+                    </Link>
+                )}
+
                 <div className="aurel-nav-actions">
 
                     {isStoreOwner && showDashboard && (
@@ -231,14 +241,7 @@ function Navbar({ introComplete = true }) {
                                 className="aurel-my-orders-link"
                                 onClick={closeMenu}
                             >
-                                <svg
-                                    viewBox="0 0 24 24"
-                                    className="my-orders-icon"
-                                    aria-hidden="true"
-                                >
-                                    <path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z" />
-                                    <path d="M4 7.5 12 12l8-4.5M12 12v9M8 5.2l8 4.5" />
-                                </svg>
+
 
                                 <span>My Orders</span>
                             </Link>

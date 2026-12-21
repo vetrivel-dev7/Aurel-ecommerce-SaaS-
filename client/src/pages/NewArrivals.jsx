@@ -504,110 +504,172 @@ function NewArrivals() {
                 </section>
             )}
 
-            {/* FOOTER */}
 
-            <footer className="aurel-new-footer">
+            {/* AUREL PREMIUM FOOTER */}
+            <footer className="aurel-footer">
 
-                <div className="aurel-new-footer-top">
-                    <div className="aurel-footer-brand">
-                        <Link to={homePath}>AUREL<span>.</span></Link>
+                <div className="aurel-footer-top">
 
-                        <p>
-                            Timeless essentials.
-                            <br />
-                            Thoughtfully considered.
-                        </p>
-                    </div>
+                    {/* NEWSLETTER */}
+                    <div className="aurel-footer-newsletter">
+                        <h2>Exclusive Updates, Refined Stories</h2>
 
-                    <form
-                        className="aurel-footer-newsletter"
-                        onSubmit={(event) => {
-                            event.preventDefault();
-
-                            const email = event.currentTarget.elements.email.value;
-
-                            if (!email.trim()) return;
-
-                            window.location.href =
-                                `mailto:hello@aurel.com?subject=${encodeURIComponent('AUREL Newsletter Subscription')}&body=${encodeURIComponent(`Please add me to the AUREL newsletter: ${email}`)}`;
-                        }}
-                    >
-                        <p className="aurel-footer-label">
-                            A NOTE FROM AUREL
-                        </p>
-
-                        <h3>
-                            Stay in the <em>know.</em>
-                        </h3>
-
-                        <div className="aurel-footer-email">
+                        <form
+                            className="aurel-footer-email-form"
+                            onSubmit={(e) => {
+                                e.preventDefault();
+                                const email = e.currentTarget.querySelector("input").value;
+                                window.location.href = `mailto:hello@aurel.com?subject=Newsletter Subscription&body=Please subscribe ${email}`;
+                            }}
+                        >
                             <input
                                 type="email"
-                                name="email"
-                                placeholder="Your email address"
+                                placeholder="Type your email"
+                                aria-label="Your email address"
                                 required
                             />
 
-                            <button type="submit">
-                                JOIN ↗
+                            <button type="submit" aria-label="Subscribe">
+                                →
                             </button>
+                        </form>
+
+                        <p className="aurel-footer-newsletter-text">
+                            Subscribe for the latest releases, selected collections,
+                            and a truly elevated experience.
+                        </p>
+
+                        <p className="aurel-footer-copyright">
+                            © 2026 AUREL. All rights reserved.
+                        </p>
+                    </div>
+
+                    {/* BRAND STATEMENT */}
+                    <div className="aurel-footer-right">
+
+                        <h2 className="aurel-footer-tagline">
+                            AUREL — Modern fashion essentials for effortless styling.
+                        </h2>
+
+                        <div className="aurel-footer-links">
+
+                            <div className="aurel-footer-column">
+                                <h3>Shop</h3>
+                                <a href="#products">Shop all</a>
+                                <a href="#products">New arrivals</a>
+                                <a href="#products">Collections</a>
+                                <a href="#products">Exclusive selection</a>
+                            </div>
+
+                            <div className="aurel-footer-column">
+                                <h3>Company</h3>
+                                <a href="#about">About</a>
+                                <a href="#about">Our story</a>
+                                <a href="#contact">Contact</a>
+                            </div>
+
+                            <div className="aurel-footer-column">
+                                <h3>Support</h3>
+                                <a href="/profile">My account</a>
+                                <a href="/orders">Track your order</a>
+                                <a href="/orders">Orders</a>
+                                <a href="/addresses">Addresses</a>
+                            </div>
+
+                            <div className="aurel-footer-column">
+                                <h3>Social Media</h3>
+
+                                <a href="https://instagram.com" target="_blank" rel="noreferrer">
+                                    Instagram
+                                </a>
+                                <a href="https://tiktok.com" target="_blank" rel="noreferrer">
+                                    TikTok
+                                </a>
+                                <a href="https://pinterest.com" target="_blank" rel="noreferrer">
+                                    Pinterest
+                                </a>
+                                <a href="https://facebook.com" target="_blank" rel="noreferrer">
+                                    Facebook
+                                </a>
+                            </div>
+
                         </div>
-
-                        <span>
-                            By subscribing, you agree to receive updates from AUREL.
-                        </span>
-                    </form>
-                </div>
-
-                <div className="aurel-footer-links">
-
-                    <div>
-                        <p>EXPLORE</p>
-                        <Link to={productsPath}>Shop</Link>
-                        <Link to="/new-arrivals">New Arrivals</Link>
-                        <Link to={`${homePath}#categories`}>Categories</Link>
-                    </div>
-
-                    <div>
-                        <p>ABOUT</p>
-                        <Link to={`${homePath}#about`}>Our Story</Link>
-                        <Link to={`${homePath}#contact`}>Contact</Link>
-                    </div>
-
-                    <div>
-                        <p>CONNECT</p>
-                        <a href="mailto:hello@aurel.com">Email Us</a>
-                        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">
-                            Instagram ↗
-                        </a>
-                        <a href="https://www.pinterest.com/" target="_blank" rel="noreferrer">
-                            Pinterest ↗
-                        </a>
                     </div>
 
                 </div>
 
-                <div className="aurel-footer-social-marquee">
+                {/* MOVING SOCIAL MEDIA STRIP */}
+                <div className="aurel-footer-marquee">
+
                     <motion.div
-                        animate={{ x: ['-25%', '0%'] }}
+                        className="aurel-footer-marquee-track"
+                        animate={{ x: ["-25%", "0%"] }}
                         transition={{
                             duration: 18,
                             repeat: Infinity,
-                            ease: 'linear'
+                            ease: "linear",
                         }}
                     >
-                        {Array.from({ length: 4 }).map((_, index) => (
-                            <span key={index}>
-                                AUREL — LESS, BUT EXCEPTIONAL ✳
-                            </span>
+                        {[1, 2, 3, 4].map((item) => (
+                            <div className="aurel-footer-marquee-group" key={item}>
+
+                                <a href="https://instagram.com" target="_blank" rel="noreferrer">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                                        <circle cx="12" cy="12" r="4" />
+                                        <circle cx="18" cy="6" r="1" className="aurel-footer-icon-dot" />
+                                    </svg>
+                                    Instagram
+                                </a>
+
+                                <span className="aurel-footer-marquee-star">✳</span>
+
+                                <a href="https://tiktok.com" target="_blank" rel="noreferrer">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M14 3v11.2a4.2 4.2 0 1 1-4-4.2" />
+                                        <path d="M14 3c.5 3 2.4 4.8 5.5 5" />
+                                    </svg>
+                                    TikTok
+                                </a>
+
+                                <span className="aurel-footer-marquee-star">✳</span>
+
+                                <a href="https://pinterest.com" target="_blank" rel="noreferrer">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <circle cx="12" cy="12" r="9" />
+                                        <path d="M10 17l2-9c1-3 5-2 5 1 0 3-3 5-5 3" />
+                                        <path d="M9 14l-1 5" />
+                                    </svg>
+                                    Pinterest
+                                </a>
+
+                                <span className="aurel-footer-marquee-star">✳</span>
+
+                                <a href="https://facebook.com" target="_blank" rel="noreferrer">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5c-.8-.1-1.8-.2-3-.2-3 0-5 1.8-5 5V9H7v4h3v8" />
+                                    </svg>
+                                    Facebook
+                                </a>
+
+                                <span className="aurel-footer-marquee-star">✳</span>
+
+                            </div>
                         ))}
                     </motion.div>
+
                 </div>
 
-                <div className="aurel-footer-bottom">
-                    <span>© 2026 AUREL. ALL RIGHTS RESERVED.</span>
-                    <span>DESIGNED WITH INTENTION.</span>
-                    <Link to={homePath}>BACK TO TOP ↑</Link>
+                {/* BRAND WORDMARK */}
+                <div className="aurel-footer-wordmark">
+                    <motion.h2
+                        initial={{ opacity: 0, y: 25, filter: "blur(8px)" }}
+                        whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                        viewport={{ once: true, amount: 0.4 }}
+                        transition={{ duration: 1, ease: "easeOut" }}
+                    >
+                        AUREL.
+                    </motion.h2>
                 </div>
 
             </footer>
