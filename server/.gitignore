@@ -5,8 +5,7 @@ node_modules/
 .env
 .env.*
 
-# Upload files
-uploads/
+
 
 # Logs
 *.log
