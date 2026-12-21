@@ -1332,7 +1332,14 @@ function Home() {
 
                                             {product.image_url ? (
                                                 <img
-                                                    src={product.image_url}
+                                                    src={
+                                                        product.image_url?.startsWith('http://localhost:5000')
+                                                            ? product.image_url.replace(
+                                                                'http://localhost:5000',
+                                                                'https://aurel-ecommerce-saas.onrender.com'
+                                                            )
+                                                            : product.image_url
+                                                    }
                                                     alt={product.name}
                                                     loading="lazy"
                                                 />
