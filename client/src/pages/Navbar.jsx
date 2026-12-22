@@ -157,6 +157,10 @@ function Navbar({ introComplete = true }) {
     return (
         <motion.header
             className="aurel-header"
+            style={{
+                backdropFilter: "blur(24px) saturate(180%)",
+                WebkitBackdropFilter: "blur(24px) saturate(180%)",
+            }}
             initial={{ opacity: 0, y: -18 }}
             animate={{
                 opacity: introComplete ? 1 : 0,
