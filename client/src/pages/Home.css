@@ -182,7 +182,14 @@
     }
 }
 
-
+.aurel-editorial-name {
+    font-family: var(--aurel-serif);
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--aurel-dark);
+    margin: 10px 0 12px;
+}
 
 
 /* =========================================

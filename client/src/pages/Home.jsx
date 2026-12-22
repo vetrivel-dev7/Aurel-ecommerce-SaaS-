@@ -1368,7 +1368,9 @@ function Home() {
                                                     {product.category_name}
                                                 </p>
 
-
+                                                <h3 className="aurel-editorial-name">
+                                                    {product.name}
+                                                </h3>
 
                                                 <p className="aurel-editorial-description">
                                                     {product.description}
