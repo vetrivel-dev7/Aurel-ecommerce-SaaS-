@@ -96,13 +96,29 @@ function Collections() {
             });
         }, 100);
     };
-
     const getProductImage = (imageUrl) => {
         if (!imageUrl) return '';
 
-        return imageUrl.startsWith('http')
-            ? imageUrl
-            : `${API_URL}${imageUrl}`;
+        const IMAGE_BASE_URL = import.meta.env.PROD
+            ? 'https://aurel-ecommerce-saas.onrender.com'
+            : 'http://localhost:5000';
+
+        if (imageUrl.startsWith('data:') || imageUrl.startsWith('blob:')) {
+            return imageUrl;
+        }
+
+        if (imageUrl.startsWith('http://localhost:5000')) {
+            return imageUrl.replace(
+                'http://localhost:5000',
+                IMAGE_BASE_URL
+            );
+        }
+
+        if (imageUrl.startsWith('http://') || imageUrl.startsWith('https://')) {
+            return imageUrl;
+        }
+
+        return `${IMAGE_BASE_URL}/${imageUrl.replace(/^\/+/, '')}`;
     };
 
     const handleProductClick = (productId) => {
@@ -216,8 +232,8 @@ function Collections() {
                                 type="button"
                                 key={category.id}
                                 className={`aurel-category-tile ${selectedCategory === String(category.id)
-                                        ? 'is-selected'
-                                        : ''
+                                    ? 'is-selected'
+                                    : ''
                                     }`}
                                 onClick={() =>
                                     handleCategoryClick(category.id)

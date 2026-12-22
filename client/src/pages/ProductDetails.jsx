@@ -163,12 +163,22 @@ function ProductDetails() {
         : Number(product?.stock || 0);
 
     const imageUrl = product?.image_url
-        ? product.image_url.startsWith('http')
+        ? product.image_url.startsWith('data:') ||
+            product.image_url.startsWith('blob:')
             ? product.image_url
-            : `http://localhost:5000${product.image_url.startsWith('/')
-                ? product.image_url
-                : `/${product.image_url}`
-            }`
+            : product.image_url.startsWith('http://localhost:5000')
+                ? product.image_url.replace(
+                    'http://localhost:5000',
+                    import.meta.env.PROD
+                        ? 'https://aurel-ecommerce-saas.onrender.com'
+                        : 'http://localhost:5000'
+                )
+                : product.image_url.startsWith('http')
+                    ? product.image_url
+                    : `${import.meta.env.PROD
+                        ? 'https://aurel-ecommerce-saas.onrender.com'
+                        : 'http://localhost:5000'
+                    }/${product.image_url.replace(/^\/+/, '')}`
         : '';
 
     const handleColorChange = (color) => {

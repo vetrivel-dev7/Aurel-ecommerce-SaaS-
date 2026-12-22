@@ -835,7 +835,16 @@ function AdminProducts() {
                                                 <div className="aurel-product-table-info">
                                                     {product.image_url ? (
                                                         <img
-                                                            src={product.image_url}
+                                                            src={
+                                                                product.image_url?.startsWith('http://localhost:5000')
+                                                                    ? product.image_url.replace(
+                                                                        'http://localhost:5000',
+                                                                        import.meta.env.PROD
+                                                                            ? 'https://aurel-ecommerce-saas.onrender.com'
+                                                                            : 'http://localhost:5000'
+                                                                    )
+                                                                    : product.image_url
+                                                            }
                                                             alt={product.name}
                                                         />
                                                     ) : (
@@ -864,10 +873,10 @@ function AdminProducts() {
                                             <td>
                                                 <span
                                                     className={`aurel-product-status ${Number(product.stock) === 0
-                                                            ? 'out'
-                                                            : Number(product.stock) <= 5
-                                                                ? 'low'
-                                                                : 'available'
+                                                        ? 'out'
+                                                        : Number(product.stock) <= 5
+                                                            ? 'low'
+                                                            : 'available'
                                                         }`}
                                                 >
                                                     {Number(product.stock) === 0

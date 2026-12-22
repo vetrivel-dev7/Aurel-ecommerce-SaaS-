@@ -73,16 +73,34 @@ function getCategoryKey(name = '') {
 function getProductImage(imageUrl) {
     if (!imageUrl) return '';
 
+    const IMAGE_BASE_URL = import.meta.env.PROD
+        ? 'https://aurel-ecommerce-saas.onrender.com'
+        : 'http://localhost:5000';
+
     if (
-        imageUrl.startsWith('http://') ||
-        imageUrl.startsWith('https://') ||
-        imageUrl.startsWith('data:')
+        imageUrl.startsWith('data:') ||
+        imageUrl.startsWith('blob:')
     ) {
         return imageUrl;
     }
 
-    const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:5000';
-    return `${apiUrl.replace(/\/$/, '')}/${imageUrl.replace(/^\//, '')}`;
+    if (
+        imageUrl.startsWith('http://localhost:5000')
+    ) {
+        return imageUrl.replace(
+            'http://localhost:5000',
+            IMAGE_BASE_URL
+        );
+    }
+
+    if (
+        imageUrl.startsWith('http://') ||
+        imageUrl.startsWith('https://')
+    ) {
+        return imageUrl;
+    }
+
+    return `${IMAGE_BASE_URL}/${imageUrl.replace(/^\/+/, '')}`;
 }
 
 function formatPrice(price) {
