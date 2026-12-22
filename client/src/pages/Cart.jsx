@@ -280,7 +280,21 @@ function Cart() {
                                         >
                                             {item.image_url ? (
                                                 <img
-                                                    src={item.image_url}
+                                                    src={
+                                                        item.image_url?.startsWith('http://localhost:5000')
+                                                            ? item.image_url.replace(
+                                                                'http://localhost:5000',
+                                                                'https://aurel-ecommerce-saas.onrender.com'
+                                                            )
+                                                            : item.image_url?.startsWith('http')
+                                                                ? item.image_url
+                                                                : item.image_url
+                                                                    ? `${import.meta.env.PROD
+                                                                        ? 'https://aurel-ecommerce-saas.onrender.com'
+                                                                        : 'http://localhost:5000'
+                                                                    }/${item.image_url.replace(/^\/+/, '')}`
+                                                                    : ''
+                                                    }
                                                     alt={item.name}
                                                 />
                                             ) : (
