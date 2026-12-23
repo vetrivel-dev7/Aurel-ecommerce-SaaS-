@@ -69,35 +69,24 @@ Store-specific data isolation helps prevent information from one store being exp
 ## Tech Stack
 
 ### Frontend
-
-- React.js
-- Vite
-- JavaScript
-- HTML5
-- CSS3
-- Axios
-- Framer Motion
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,js,html,css" />
+</p>
 
 ### Backend
-
-- Node.js
-- Express.js
-- REST API
-- JWT Authentication
-- bcryptjs
-- Multer
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
 ### Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
-- MySQL
-
-### Deployment & Tools
-
-- Vercel
-- Render
-- Git
-- GitHub
-- Postman
+### Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
 ## System Architecture
 
