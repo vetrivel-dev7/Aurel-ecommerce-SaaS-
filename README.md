@@ -20,6 +20,12 @@
 
 Each store has its own products, customers, cart, orders and store-owner dashboard, while a central super-admin dashboard provides platform-level management.
 
+## Website Preview
+
+<p align="center">
+  <img src="aurel-homepage.png" width="100%" alt="AUREL Homepage Preview" />
+</p>
+
 ## Key Features
 
 - Multi-store architecture with store-specific data.
