@@ -99,15 +99,39 @@ Store-specific data isolation helps prevent information from one store being exp
 - GitHub
 - Postman
 
-## Architecture
+## System Architecture
 
-AUREL follows a multi-tenant architecture.
+```mermaid
+flowchart TD
+    A[Customer] --> F[React Frontend]
+    B[Store Owner] --> F
+    C[Super Admin] --> F
 
-- **Super Admin:** Manages stores and platform-level information.
-- **Store Owner:** Manages their own store, products, inventory and orders.
-- **Customer:** Browses products, manages cart and wishlist, and places orders.
+    F --> G[Axios API Requests]
+    G --> H[Node.js + Express Backend]
 
-Store-specific data is isolated to prevent customers and store owners from accessing another store's information.
+    H --> I[JWT Authentication]
+    H --> J[Role-Based Access Control]
+    H --> K[Store Isolation Middleware]
+
+    K --> L[REST API Routes]
+    L --> M[MySQL Database]
+
+    M --> N[Stores]
+    M --> O[Users]
+    M --> P[Products & Variants]
+    M --> Q[Cart & Wishlist]
+    M --> R[Orders]
+```
+
+### Architecture Overview
+
+- **Frontend:** React application powered by Vite.
+- **Backend:** Node.js and Express REST API.
+- **Authentication:** JWT-based authentication.
+- **Authorization:** Role-based access control.
+- **Multi-tenancy:** Store-specific data isolation.
+- **Database:** MySQL relational database.
 
 ## Project Structure
 
