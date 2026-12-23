@@ -69,6 +69,7 @@ Store-specific data isolation helps prevent information from one store being exp
 ## Tech Stack
 
 ### Frontend
+<!-- Tech Stack Icons -->
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite,js,html,css" />
 </p>
