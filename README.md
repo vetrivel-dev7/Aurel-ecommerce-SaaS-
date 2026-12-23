@@ -46,6 +46,26 @@ Each store has its own products, customers, cart, orders and store-owner dashboa
 - Store activation and deactivation.
 - Responsive storefront experience.
 
+## User Roles
+
+| Role | Capabilities |
+|---|---|
+| **Customer** | Browse products, wishlist, cart, checkout and track orders |
+| **Store Owner** | Manage products, categories, inventory and customer orders |
+| **Super Admin** | Manage stores, monitor platform activity and control store status |
+
+## Multi-Store Experience
+
+AUREL supports multiple independent stores within one platform.
+
+Each store has its own:
+- Storefront and product catalogue
+- Customer shopping cart and wishlist
+- Orders and inventory
+- Store-owner dashboard
+
+Store-specific data isolation helps prevent information from one store being exposed to another.
+
 ## Tech Stack
 
 ### Frontend
