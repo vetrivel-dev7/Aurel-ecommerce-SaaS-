@@ -224,10 +224,11 @@ Open the local frontend URL shown by Vite in your browser.
 
 ## Future Improvements
 
-- Online payment gateway integration.
-- Custom domains for individual stores.
-- Automated SaaS subscription and billing.
-- Persistent cloud image storage.
+- Online payment gateway integration
+- Custom domains for individual stores
+- Automated SaaS subscription and billing
+- Persistent cloud image storage
+
 
 ## Developer
 
