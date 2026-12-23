@@ -23,7 +23,7 @@ Each store has its own products, customers, cart, orders and store-owner dashboa
 ## Website Preview
 
 <p align="center">
-  <img src="aurel-homepage.png" width="100%" alt="AUREL Homepage Preview" />
+  <img src="./aurel-homepage" width="100%" alt="AUREL Homepage Preview" />
 </p>
 
 ## Key Features
