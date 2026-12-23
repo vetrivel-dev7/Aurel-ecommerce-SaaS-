@@ -89,6 +89,17 @@ Store-specific data isolation helps prevent information from one store being exp
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
+## Live Demo
+
+<p align="center">
+  <a href="https://aurel-ecommerce-saa-s.vercel.app/">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20AUREL-1f6b50?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://github.com/vetrivel-dev7/Aurel-ecommerce-SaaS-">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-24292e?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 ## System Architecture
 
 ```mermaid
