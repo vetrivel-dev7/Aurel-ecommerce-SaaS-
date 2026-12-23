@@ -1,0 +1,179 @@
+# AUREL — Multi-Store E-commerce SaaS
+
+\<p align="center">
+&#x20; \<strong>A modern e-commerce platform built for independent fashion and lifestyle businesses.\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://aurel-ecommerce-saa-s.vercel.app/](https://aurel-ecommerce-saa-s.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-Visit_AUREL-8B9EFF?style=for-the-badge](https://img.shields.io/badge/LIVE_DEMO-Visit_AUREL-8B9EFF?style=for-the-badge)" alt="Live Demo"/>
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-DEPLOYED-success?style=for-the-badge](https://img.shields.io/badge/STATUS-DEPLOYED-success?style=for-the-badge)" alt="Deployed"/>
+&#x20; \<img src="[https://img.shields.io/badge/PROJECT-FULL_STACK-blue?style=for-the-badge](https://img.shields.io/badge/PROJECT-FULL_STACK-blue?style=for-the-badge)" alt="Full Stack"/>
+\</p>
+
+---
+
+## Overview
+
+**AUREL** is a multi-tenant e-commerce SaaS platform designed to help independent businesses manage their own online stores.
+
+Each store has its own products, customers, cart, orders and store-owner dashboard, while a central super-admin dashboard provides platform-level management.
+
+## Key Features
+
+- Multi-store architecture with store-specific data.
+- Customer registration and authentication.
+- Product and category management.
+- Product variants with size and colour selection.
+- Shopping cart and wishlist.
+- Customer order placement and order tracking.
+- Cash on Delivery (COD) checkout.
+- Store-owner dashboard and management.
+- Super-admin dashboard for platform management.
+- Store activation and deactivation.
+- Responsive storefront experience.
+
+## Tech Stack
+
+### Frontend
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Axios
+- Framer Motion
+
+### Backend
+
+- Node.js
+- Express.js
+- REST API
+- JWT Authentication
+- bcryptjs
+- Multer
+
+### Database
+
+- MySQL
+
+### Deployment & Tools
+
+- Vercel
+- Render
+- Git
+- GitHub
+- Postman
+
+## Architecture
+
+AUREL follows a multi-tenant architecture.
+
+- **Super Admin:** Manages stores and platform-level information.
+- **Store Owner:** Manages their own store, products, inventory and orders.
+- **Customer:** Browses products, manages cart and wishlist, and places orders.
+
+Store-specific data is isolated to prevent customers and store owners from accessing another store's information.
+
+## Project Structure
+
+```text
+AUREL/
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── services/
+│   │   └── assets/
+│   └── package.json
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── uploads/
+│   └── index.js
+│
+└── README.md
+```
+
+## Live Demo
+
+\<p align="center">   \<a href="[https://aurel-ecommerce-saa-s.vercel.app/](https://aurel-ecommerce-saa-s.vercel.app/)">     \<strong>Explore AUREL Live →\</strong>   \</a> \</p>
+
+## Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/vetrivel-dev7/Aurel-ecommerce-SaaS-.git
+cd Aurel-ecommerce-SaaS-
+```
+
+### 2. Install frontend dependencies
+
+```bash
+cd client
+npm install
+```
+
+### 3. Install backend dependencies
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the `server` folder.
+
+Configure your local database credentials and JWT secret using the variable names expected by the backend.
+
+Never commit your `.env` file or expose production credentials.
+
+### 5. Start the backend
+
+```bash
+cd server
+npm start
+```
+
+### 6. Start the frontend
+
+```bash
+cd client
+npm run dev
+```
+
+Open the local frontend URL shown by Vite in your browser.
+
+## Future Improvements
+
+- Online payment gateway integration.
+- Custom domains for individual stores.
+- Automated SaaS subscription and billing.
+- Persistent cloud image storage.
+
+## Developer
+
+**Vetrivel**
+
+Full-Stack Developer | Building Digital Experiences
+
+- GitHub: [@vetrivel-dev7](https://github.com/vetrivel-dev7)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/vetri-vel-b506bb398/)
+- Email: [vetrivel.dev7@gmail.com](mailto\:vetrivel.dev7@gmail.com)
+
+---
+
+\<p align="center">
+&#x20; \<strong>Built with passion by Vetrivel.\</strong>
+\</p>
