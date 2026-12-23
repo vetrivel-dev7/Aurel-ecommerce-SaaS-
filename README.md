@@ -100,6 +100,16 @@ Store-specific data isolation helps prevent information from one store being exp
   </a>
 </p>
 
+## Project Highlights
+
+- Multi-store SaaS architecture
+- Role-based access for Customers, Store Owners and Super Admin
+- Store-specific product, cart, wishlist and order management
+- Product variants with size, colour and stock tracking
+- JWT authentication and protected routes
+- Responsive storefront and admin dashboards
+- COD-based order placement and management
+
 ## System Architecture
 
 ```mermaid
